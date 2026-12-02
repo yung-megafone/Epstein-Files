@@ -17,7 +17,7 @@ sha256 = "29acc987cd7fadfbbf94444ed165750b84d82c85af3703bab74308ea9e91e910"
 
 [[collections]]
 title = "combined-all-epstein-files"
-summary = "Torrent file kept in this repo but not documented elsewhere. Origin and contents unknown."
+summary = "Torrent file kept in this repo but not documented elsewhere. Origin unknown."
 size = "33.4 GB"
 
 [[collections.sources]]
