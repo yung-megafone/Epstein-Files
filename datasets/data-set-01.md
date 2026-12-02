@@ -65,7 +65,7 @@ Torrent
 
 **Infohash (from torrent file):** `4e2fd3707919bebc3177e85498d67cb7474bfd96`
 
-Different infohash from the community magnet above, and about twice its size (2.66 GB vs 1.33 GB). Contents not yet cross-checked.
+Contains the Data Set 1 folder twice (duplicated by the original creator), so it is exactly double the size of the data set. Different infohash from the community magnet above.
 
 ## Notes
 

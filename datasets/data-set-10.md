@@ -6,7 +6,7 @@
 
 | Status | Size | Sources |
 |---|---|---|
-| Available | 78.65 GB | 4 |
+| Available | 78.64 GB (zip) | 4 |
 
 ## Sources
 
