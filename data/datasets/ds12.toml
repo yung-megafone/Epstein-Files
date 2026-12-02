@@ -1,0 +1,42 @@
+id = 12
+title = "Data Set 12"
+size = "114.1 MB"
+status = "available"
+status_note = "3 files missing from DOJ zip"
+notes = """
+At least three files are missing from the DOJ-provided zip but were served individually:
+
+- [EFTA02731790.pdf](https://www.justice.gov/epstein/files/DataSet%2012/EFTA02731790.pdf)
+- [EFTA02731812.pdf](https://www.justice.gov/epstein/files/DataSet%2012/EFTA02731812.pdf)
+- [EFTA02731852.pdf](https://www.justice.gov/epstein/files/DataSet%2012/EFTA02731852.pdf)
+
+Community reconstructions may contain more files than the originally advertised archive size.
+"""
+references = [
+  { label = "Missing files discussion (#10)", url = "https://github.com/yung-megafone/Epstein-Files/issues/10" },
+]
+
+[[sources]]
+kind = "torrent"
+name = "Community torrent (VOL00012)"
+recommended = true
+magnet = "magnet:?xt=urn:btih:3db3fc05e2481513675a50e313333692995e19ca&dn=VOL00012&xl=125711730"
+sha256 = "b5314b7efca98e25d8b35e4b7fac3ebb3ca2e6cfd0937aa2300ca8b71543bbe2"
+
+[[sources]]
+kind = "archive-org"
+name = "Internet Archive"
+url = "https://archive.org/details/data-set-12_202601"
+sha256 = "B5314B7EFCA98E25D8B35E4B7FAC3EBB3CA2E6CFD0937AA2300CA8B71543BBE2"
+
+[[sources]]
+kind = "mirror"
+name = "GeekenDev's original DOJ mirror"
+credit = "GeekenDev"
+url = "https://doj-files.geeken.dev/doj_zips/original_archives/DataSet%2012.zip"
+sha256 = "B5314B7EFCA98E25D8B35E4B7FAC3EBB3CA2E6CFD0937AA2300CA8B71543BBE2"
+
+[[sources]]
+kind = "doj"
+name = "Official DOJ"
+url = "https://www.justice.gov/epstein/files/DataSet%2012.zip"

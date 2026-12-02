@@ -1,0 +1,32 @@
+id = 10
+title = "Data Set 10"
+size = "78.65 GB"
+status = "available"
+notes = "Alternate sets may have fewer redactions."
+
+[[sources]]
+kind = "torrent"
+name = "Community torrent"
+recommended = true
+torrent_file = "Torrent Files/DataSet 10.zip.torrent"
+magnet = "magnet:?xt=urn:btih:d509cc4ca1a415a9ba3b6cb920f67c44aed7fe1f&dn=DataSet%2010.zip&xl=84439381640"
+sha256 = "7d6935b1c63ff2f6bcabdd024ebc2a770f90c43b0d57b646fa7cbd4c0abcf846"
+
+[[sources]]
+kind = "archive-org"
+name = "Internet Archive"
+url = "https://archive.org/download/data-set-10/DataSet%2010.zip"
+sha256 = "7D6935B1C63FF2F6BCABDD024EBC2A770F90C43B0D57B646FA7CBD4C0ABCF846"
+
+[[sources]]
+kind = "mirror"
+name = "GeekenDev's original DOJ mirror"
+credit = "GeekenDev"
+url = "https://doj-files.geeken.dev/doj_zips/original_archives/DataSet%2010.zip"
+sha256 = "7D6935B1C63FF2F6BCABDD024EBC2A770F90C43B0D57B646FA7CBD4C0ABCF846"
+
+[[sources]]
+kind = "doj"
+name = "Official DOJ"
+state = "deprecated"
+url = "https://www.justice.gov/epstein/files/DataSet%2010.zip"

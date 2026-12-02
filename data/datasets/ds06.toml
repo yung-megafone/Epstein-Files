@@ -1,0 +1,37 @@
+id = 6
+title = "Data Set 6"
+size = "51.2 MB"
+status = "available"
+notes = "Updated torrent contains fewer redactions than the later DOJ re-upload."
+references = [ { label = "Less-redacted torrent discussion (#11)", url = "https://github.com/yung-megafone/Epstein-Files/issues/11#issuecomment-3902460186" } ]
+
+[[sources]]
+kind = "torrent"
+name = "Community torrent (VOL00006)"
+recommended = true
+magnet = "magnet:?xt=urn:btih:6d1792e4d04d814bbbf0ed06e70ee72b92b5544f&dn=VOL00006&xl=55600717"
+sha256 = "4ed74dcce6d7f7fd1b7b298d76de2f5e6eaca190562f8310ca5011b354314785"
+
+[[sources]]
+kind = "archive-org"
+name = "Internet Archive"
+url = "https://archive.org/download/data-set-1/DataSet%206.zip"
+sha256 = "D54D26D94127B9A277CF3F7D9EEAF9A7271F118757997EDAC3BC6E1039ED6555"
+
+[[sources]]
+kind = "mirror"
+name = "GeekenDev's original DOJ mirror"
+credit = "GeekenDev"
+url = "https://doj-files.geeken.dev/doj_zips/original_archives/DataSet%206.zip"
+sha256 = "4ED74DCCE6D7F7FD1B7B298D76DE2F5E6EACA190562F8310CA5011B354314785"
+
+[[sources]]
+kind = "doj"
+name = "Official DOJ"
+url = "https://www.justice.gov/epstein/files/DataSet%206.zip"
+
+[[sources]]
+kind = "torrent"
+name = "Torrent file kept in this repo"
+torrent_file = "Torrent Files/DataSet 6.torrent"
+notes = "Different infohash from the community magnet above but the same total size; likely the same files packaged differently. Not yet cross-checked."

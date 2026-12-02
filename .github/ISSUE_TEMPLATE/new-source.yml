@@ -1,0 +1,74 @@
+name: Submit a source
+description: A new mirror, torrent, archive copy, or recovered files for a data set.
+title: "[Source] Data Set ?: "
+labels: ["new-source"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping preserve these files. **Only publicly released material.** No leaks, no private data, nothing obtained by unauthorized access.
+        Check the [data set pages](https://github.com/yung-megafone/Epstein-Files/tree/main/datasets) first so we don't duplicate.
+  - type: dropdown
+    id: dataset
+    attributes:
+      label: Data set
+      options: ["Data Set 1", "Data Set 2", "Data Set 3", "Data Set 4", "Data Set 5", "Data Set 6", "Data Set 7", "Data Set 8", "Data Set 9", "Data Set 10", "Data Set 11", "Data Set 12", "Multiple / collection", "Other public release (FOIA, court records, etc.)"]
+    validations: { required: true }
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Source type
+      options: ["Torrent (magnet or .torrent)", "Internet Archive", "HTTP mirror", "Official DOJ link", "Individual recovered files"]
+    validations: { required: true }
+  - type: input
+    id: name
+    attributes:
+      label: Name for this source
+      description: How it should be listed, e.g. "@yourname's reconstructed Data Set 9"
+    validations: { required: true }
+  - type: textarea
+    id: link
+    attributes:
+      label: URL or magnet link
+      description: Paste the full link. For .torrent files, attach the file here.
+      render: text
+    validations: { required: true }
+  - type: input
+    id: sha256
+    attributes:
+      label: SHA256
+      description: Hash of the archive or zip, if you have one (64 hex characters)
+  - type: input
+    id: size
+    attributes:
+      label: Size
+      placeholder: "e.g. 181.3 GB"
+  - type: dropdown
+    id: completeness
+    attributes:
+      label: How does it compare to the original release?
+      options: ["Identical to the original DOJ zip", "Fewer redactions than current DOJ copy", "Reconstructed / more complete", "Partial", "Repackaged (same files, different structure)", "Not sure"]
+    validations: { required: true }
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Where it came from
+      description: How and when you obtained it, and the original source URL(s). Even partial information helps.
+    validations: { required: true }
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: File counts, directory layout, known missing or corrupted files, anything else.
+  - type: input
+    id: credit
+    attributes:
+      label: Credit as
+      description: Name or handle to credit, or leave blank
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: This material was publicly released, and I did not obtain it through unauthorized access.
+          required: true

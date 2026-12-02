@@ -1,0 +1,58 @@
+# data/
+
+The source of truth for the index. `datasets/*.md` and the table in the root `README.md` are generated from these files:
+
+```bash
+python3 scripts/build.py          # regenerate
+python3 scripts/build.py --check  # validate only (this runs in CI)
+```
+
+Needs Python 3.11+ and nothing else.
+
+## Adding a source
+
+Append a block to the right `datasets/dsNN.toml`:
+
+```toml
+[[sources]]
+kind = "torrent"                # torrent | archive-org | mirror | doj
+name = "@someone's reconstructed Data Set 9"   # unique within the file; also becomes the link anchor
+magnet = "magnet:?xt=urn:btih:..."
+sha256 = "..."                  # optional, 64 hex chars
+size = "181.3 GB"               # optional
+credit = "someone"              # optional
+notes = "One-line note."        # optional, markdown
+```
+
+Then run `python3 scripts/build.py` and commit both the `.toml` and the regenerated pages.
+
+## Field reference
+
+**Data set** (top of each file)
+
+| Field | Required | Notes |
+|---|---|---|
+| `id` | yes | Number, unique |
+| `title` | yes | |
+| `size` | yes | As advertised |
+| `status` | yes | `available` · `partial` · `missing` |
+| `status_note` | | Short qualifier shown next to status, e.g. `~99.9% reconstructed` |
+| `summary` | | One paragraph at the top of the page |
+| `notes` | | Markdown, shown under *Notes* |
+| `references` | | List of `{ label, url }`, usually issue links |
+
+**Source** (`[[sources]]`)
+
+| Field | Required | Notes |
+|---|---|---|
+| `kind` | yes | `torrent` · `archive-org` · `mirror` · `doj` |
+| `name` | yes | |
+| `url` / `magnet` / `torrent_file` | at least one | `url` must be https. `torrent_file` is a repo path; its infohash is checked against `magnet`. |
+| `state` | | `active` (default) · `deprecated` (link dead or worse) · `historical` (superseded, kept for the record) |
+| `recommended` | | `true` on at most one source per data set; it's used for the README quick links |
+| `sha256`, `size`, `credit`, `notes` | | |
+| `details` | | Long markdown, shown collapsed under *Contributor notes* |
+
+Sources are listed recommended first, then active, deprecated and historical. Nothing gets deleted: mark it `historical` instead. That keeps the append-only promise of the [archival record](../notes/archives/README.md).
+
+`collections.toml` holds bundles that span several data sets, with the same source fields.

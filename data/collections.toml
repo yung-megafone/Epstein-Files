@@ -1,0 +1,27 @@
+# Multi-dataset bundles. Same source fields as data/datasets/*.toml.
+
+[[collections]]
+title = "Structured Dataset (mostly full), Data Sets 1–12"
+summary = "Reference build, not canonical: DS09 incomplete, includes later-redacted variants, normalized structure. See the archival record."
+credit = "excoffierleonard"
+size = "206.18 GB"
+released = "2026-02-04"
+
+[[collections.sources]]
+kind = "torrent"
+name = "epstein-files-structured-full-20250204.tar.zst"
+state = "historical"
+torrent_file = "Torrent Files/epstein-files-structured-full-20250204.tar.zst.torrent"
+magnet = "magnet:?xt=urn:btih:f5cbe5026b1f86617c520d0a9cd610d6254cbe85&dn=epstein-files-structured-full-20250204.tar.zst&xl=221393230690"
+sha256 = "29acc987cd7fadfbbf94444ed165750b84d82c85af3703bab74308ea9e91e910"
+
+[[collections]]
+title = "combined-all-epstein-files"
+summary = "Torrent file kept in this repo but not documented elsewhere. Origin and contents unknown."
+size = "33.4 GB"
+
+[[collections.sources]]
+kind = "torrent"
+name = "combined-all-epstein-files"
+state = "historical"
+torrent_file = "Torrent Files/combined-all-epstein-files_archive.torrent"
