@@ -30,7 +30,7 @@ magnet:?xt=urn:btih:f5cbe5026b1f86617c520d0a9cd610d6254cbe85&dn=epstein-files-st
 
 33.4 GB
 
-Torrent file kept in this repo but not documented elsewhere. Origin and contents unknown.
+Torrent file kept in this repo but not documented elsewhere. Origin unknown.
 
 ### combined-all-epstein-files
 
