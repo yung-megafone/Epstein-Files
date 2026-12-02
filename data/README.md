@@ -15,7 +15,7 @@ Append a block to the right `datasets/dsNN.toml`:
 
 ```toml
 [[sources]]
-kind = "torrent"                # torrent | archive-org | mirror | doj
+kind = "torrent"                # torrent | archive-org | mirror | doj | viewer
 name = "@someone's reconstructed Data Set 9"   # unique within the file; also becomes the link anchor
 magnet = "magnet:?xt=urn:btih:..."
 sha256 = "..."                  # optional, 64 hex chars
@@ -45,7 +45,7 @@ Then run `python3 scripts/build.py` and commit both the `.toml` and the regenera
 
 | Field | Required | Notes |
 |---|---|---|
-| `kind` | yes | `torrent` · `archive-org` · `mirror` · `doj` |
+| `kind` | yes | `torrent` · `archive-org` · `mirror` · `doj` · `viewer` (browse/view individual files; never used as a quick download) |
 | `name` | yes | |
 | `url` / `magnet` / `torrent_file` | at least one | `url` must be https. `torrent_file` is a repo path; its infohash is checked against `magnet`. |
 | `state` | | `active` (default) · `deprecated` (link dead or worse) · `historical` (superseded, kept for the record) |

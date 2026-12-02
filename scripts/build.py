@@ -22,7 +22,7 @@ README = ROOT / "README.md"
 REPO_URL = "https://github.com/yung-megafone/Epstein-Files"
 NEW_SOURCE_URL = f"{REPO_URL}/issues/new?template=new-source.yml"
 
-KINDS = {"torrent": "Torrent", "archive-org": "Internet Archive", "mirror": "HTTP mirror", "doj": "Official DOJ"}
+KINDS = {"torrent": "Torrent", "archive-org": "Internet Archive", "mirror": "HTTP mirror", "doj": "Official DOJ", "viewer": "Browse individual files"}
 STATES = {"active", "deprecated", "historical"}
 STATUSES = {"available": "Available", "partial": "Partial", "missing": "Missing"}
 HTTP_KINDS = ("archive-org", "mirror", "doj")

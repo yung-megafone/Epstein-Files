@@ -18,7 +18,7 @@ body:
     id: kind
     attributes:
       label: Source type
-      options: ["Torrent (magnet or .torrent)", "Internet Archive", "HTTP mirror", "Official DOJ link", "Individual recovered files"]
+      options: ["Torrent (magnet or .torrent)", "Internet Archive", "HTTP mirror", "Official DOJ link or file viewer", "Individual recovered files"]
     validations: { required: true }
   - type: input
     id: name
