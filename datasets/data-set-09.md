@@ -6,7 +6,7 @@
 
 | Status | Size | Sources |
 |---|---|---|
-| Partial (~99.9% reconstructed) | ~180 GB | 7 |
+| Partial (~99.9% reconstructed) | ~180 GB | 8 |
 
 Largest and least stable release. The DOJ zip was incomplete and was cut off mid-distribution; the community rebuilt it from partial downloads and direct file recovery.
 
@@ -16,7 +16,8 @@ Largest and least stable release. The DOJ zip was incomplete and was cut off mid
 |---|---|---|---|
 | [@jeefiles' reconstructed Data Set 9](#jeefiles-reconstructed-data-set-9) (recommended) | Torrent | active | `eb3c112a62d3…` |
 | [GeekenDev's community-reconstructed DOJ mirror](#geekendev-s-community-reconstructed-doj-mirror) | HTTP mirror | active | `eb3c112a62d3…` |
-| [Official DOJ](#official-doj) | Official DOJ | deprecated | — |
+| [DOJ individual file viewer](#doj-individual-file-viewer) | Browse individual files | active | — |
+| [Official DOJ zip](#official-doj-zip) | Official DOJ | deprecated | — |
 | [@t-wilis' reconstructed Data Set 9](#t-wilis-reconstructed-data-set-9) | Torrent | historical | `1472d41d66b0…` |
 | [u/FuckThisSite3's Data Set 9](#u-fuckthissite3-s-data-set-9) | Torrent | historical | `5adc043bcf94…` |
 | [ym's compiled flattened PDFs](#ym-s-compiled-flattened-pdfs) | Torrent | historical | — |
@@ -92,8 +93,17 @@ HTTP mirror · credit: GeekenDev
 
 **SHA256:** `eb3c112a62d326e302bcfc6224cc1d31a5fff6c5f3bdf9f4ec32089511191922`
 
-<a id="official-doj"></a>
-### Official DOJ
+<a id="doj-individual-file-viewer"></a>
+### DOJ individual file viewer
+
+Browse individual files
+
+**Download:** <https://www.justice.gov/epstein>
+
+The DOJ still serves files one at a time under `https://www.justice.gov/epstein/files/DataSet%209/<EFTA number>.<ext>`. Whether that corpus is complete has not been verified.
+
+<a id="official-doj-zip"></a>
+### Official DOJ zip
 
 Official DOJ · *Deprecated*
 

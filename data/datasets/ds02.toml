@@ -27,8 +27,15 @@ sha256 = "62CF3DC6653B62F38171BB1F3771876DA4BDC4AA20CAE7D24BD12717169723F0"
 
 [[sources]]
 kind = "doj"
-name = "Official DOJ"
+name = "Official DOJ zip"
+state = "deprecated"
 url = "https://www.justice.gov/epstein/files/DataSet%202.zip"
+
+[[sources]]
+kind = "viewer"
+name = "DOJ individual file viewer"
+url = "https://www.justice.gov/epstein"
+notes = "The DOJ still serves files one at a time under `https://www.justice.gov/epstein/files/DataSet%202/<EFTA number>.<ext>`. Whether that corpus is complete has not been verified."
 
 [[sources]]
 kind = "torrent"

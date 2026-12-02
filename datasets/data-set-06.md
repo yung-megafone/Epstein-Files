@@ -6,7 +6,7 @@
 
 | Status | Size | Sources |
 |---|---|---|
-| Available | 51.2 MB | 5 |
+| Available | 51.2 MB | 6 |
 
 ## Sources
 
@@ -15,8 +15,9 @@
 | [Community torrent (VOL00006)](#community-torrent-vol00006) (recommended) | Torrent | active | `4ed74dcce6d7…` |
 | [Internet Archive](#internet-archive) | Internet Archive | active | `d54d26d94127…` |
 | [GeekenDev's original DOJ mirror](#geekendev-s-original-doj-mirror) | HTTP mirror | active | `4ed74dcce6d7…` |
-| [Official DOJ](#official-doj) | Official DOJ | active | — |
+| [DOJ individual file viewer](#doj-individual-file-viewer) | Browse individual files | active | — |
 | [Torrent file kept in this repo](#torrent-file-kept-in-this-repo) | Torrent | active | — |
+| [Official DOJ zip](#official-doj-zip) | Official DOJ | deprecated | — |
 
 <a id="community-torrent-vol00006"></a>
 ### Community torrent (VOL00006)
@@ -49,12 +50,14 @@ HTTP mirror · credit: GeekenDev
 
 **SHA256:** `4ed74dcce6d7f7fd1b7b298d76de2f5e6eaca190562f8310ca5011b354314785`
 
-<a id="official-doj"></a>
-### Official DOJ
+<a id="doj-individual-file-viewer"></a>
+### DOJ individual file viewer
 
-Official DOJ
+Browse individual files
 
-**Download:** <https://www.justice.gov/epstein/files/DataSet%206.zip>
+**Download:** <https://www.justice.gov/epstein>
+
+The DOJ still serves files one at a time under `https://www.justice.gov/epstein/files/DataSet%206/<EFTA number>.<ext>`. Whether that corpus is complete has not been verified.
 
 <a id="torrent-file-kept-in-this-repo"></a>
 ### Torrent file kept in this repo
@@ -66,6 +69,13 @@ Torrent
 **Infohash (from torrent file):** `05e7b8aefd91cefcbe28a8788d3ad4a0db47d5e2`
 
 Different infohash from the community magnet above but the same total size; likely the same files packaged differently. Not yet cross-checked.
+
+<a id="official-doj-zip"></a>
+### Official DOJ zip
+
+Official DOJ · *Deprecated*
+
+**Download:** <https://www.justice.gov/epstein/files/DataSet%206.zip>
 
 ## Notes
 

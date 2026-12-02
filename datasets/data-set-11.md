@@ -6,7 +6,7 @@
 
 | Status | Size | Sources |
 |---|---|---|
-| Available | 25.55 GB (zip) | 3 |
+| Available | 25.55 GB (zip) | 4 |
 
 ## Sources
 
@@ -14,7 +14,8 @@
 |---|---|---|---|
 | [Community torrent](#community-torrent) (recommended) | Torrent | active | `9714273b9e32…` |
 | [GeekenDev's original DOJ mirror](#geekendev-s-original-doj-mirror) | HTTP mirror | active | `9714273b9e32…` |
-| [Official DOJ](#official-doj) | Official DOJ | deprecated | — |
+| [DOJ individual file viewer](#doj-individual-file-viewer) | Browse individual files | active | — |
+| [Official DOJ zip](#official-doj-zip) | Official DOJ | deprecated | — |
 
 <a id="community-torrent"></a>
 ### Community torrent
@@ -40,8 +41,17 @@ HTTP mirror · credit: GeekenDev
 
 **SHA256:** `9714273b9e325f0a1f406063c795db32f5da2095b75e602d4c4fbaba5de3ed80`
 
-<a id="official-doj"></a>
-### Official DOJ
+<a id="doj-individual-file-viewer"></a>
+### DOJ individual file viewer
+
+Browse individual files
+
+**Download:** <https://www.justice.gov/epstein>
+
+The DOJ still serves files one at a time under `https://www.justice.gov/epstein/files/DataSet%2011/<EFTA number>.<ext>`. Whether that corpus is complete has not been verified.
+
+<a id="official-doj-zip"></a>
+### Official DOJ zip
 
 Official DOJ · *Deprecated*
 

@@ -8,7 +8,7 @@ Every [data set page](../datasets/) lists its sources in order of preference. Th
 |---|---|---|
 | **Torrent** (recommended) | Large sets, unreliable connections, helping preserve | Needs a BitTorrent client |
 | **Internet Archive / HTTP mirror** | Small sets, networks that block BitTorrent | Can be slow; resume support varies |
-| **Official DOJ** | Provenance | Often slow, rate-limited, cut off, or since replaced with more-redacted copies |
+| **Official DOJ** | Provenance | The original zip links are all deprecated. The DOJ still serves files individually for viewing, but that corpus's completeness is unverified. |
 
 ## Using a torrent
 
