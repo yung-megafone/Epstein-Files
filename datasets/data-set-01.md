@@ -14,9 +14,9 @@
 |---|---|---|---|
 | [Community torrent (VOL00001)](#community-torrent-vol00001) (recommended) | Torrent | active | `6aca077cf080…` |
 | [Internet Archive](#internet-archive) | Internet Archive | active | `598f4d2d71f0…` |
-| [GeekenDev's original DOJ mirror](#geekendev-s-original-doj-mirror) | HTTP mirror | active | `26cf80310509…` |
 | [DOJ individual file viewer](#doj-individual-file-viewer) | Browse individual files | active | — |
 | [Torrent file kept in this repo](#torrent-file-kept-in-this-repo) | Torrent | active | — |
+| [GeekenDev's original DOJ mirror](#geekendev-s-original-doj-mirror) | HTTP mirror | deprecated | `26cf80310509…` |
 | [Official DOJ zip](#official-doj-zip) | Official DOJ | deprecated | — |
 
 <a id="community-torrent-vol00001"></a>
@@ -41,15 +41,6 @@ Internet Archive
 
 **SHA256:** `598f4d2d71f0d183cf898cd9d6fb8ec1f6161e0e71d8c37897936aef75f860b4`
 
-<a id="geekendev-s-original-doj-mirror"></a>
-### GeekenDev's original DOJ mirror
-
-HTTP mirror · credit: GeekenDev
-
-**Download:** <https://doj-files.geeken.dev/doj_zips/original_archives/DataSet%201.zip>
-
-**SHA256:** `26cf803105093fdc69a34ec1ef2c43e274771ac7dd1bb4a5e89027622afa0355`
-
 <a id="doj-individual-file-viewer"></a>
 ### DOJ individual file viewer
 
@@ -69,6 +60,17 @@ Torrent
 **Infohash (from torrent file):** `4e2fd3707919bebc3177e85498d67cb7474bfd96`
 
 Contains the Data Set 1 folder twice (duplicated by the original creator), so it is exactly double the size of the data set. Different infohash from the community magnet above.
+
+<a id="geekendev-s-original-doj-mirror"></a>
+### GeekenDev's original DOJ mirror
+
+HTTP mirror · *Deprecated* · credit: GeekenDev
+
+**Download:** <https://doj-files.geeken.dev/doj_zips/original_archives/DataSet%201.zip>
+
+**SHA256:** `26cf803105093fdc69a34ec1ef2c43e274771ac7dd1bb4a5e89027622afa0355`
+
+Offline since at least 2026-12-04: the `geeken.dev` domain no longer resolves (NXDOMAIN). The SHA256 is kept because it still verifies copies from other sources.
 
 <a id="official-doj-zip"></a>
 ### Official DOJ zip

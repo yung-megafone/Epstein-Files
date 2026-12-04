@@ -22,8 +22,10 @@ sha256 = "598F4D2D71F0D183CF898CD9D6FB8EC1F6161E0E71D8C37897936AEF75F860B4"
 kind = "mirror"
 name = "GeekenDev's original DOJ mirror"
 credit = "GeekenDev"
+state = "deprecated"
 url = "https://doj-files.geeken.dev/doj_zips/original_archives/DataSet%201.zip"
 sha256 = "26CF803105093FDC69A34EC1EF2C43E274771AC7DD1BB4A5E89027622AFA0355"
+notes = "Offline since at least 2026-12-04: the `geeken.dev` domain no longer resolves (NXDOMAIN). The SHA256 is kept because it still verifies copies from other sources."
 
 [[sources]]
 kind = "doj"

@@ -14,9 +14,9 @@
 |---|---|---|---|
 | [Community torrent (VOL00005)](#community-torrent-vol00005) (recommended) | Torrent | active | `eeda87e74748…` |
 | [Internet Archive](#internet-archive) | Internet Archive | active | `7317e2ad089c…` |
-| [GeekenDev's original DOJ mirror](#geekendev-s-original-doj-mirror) | HTTP mirror | active | `eeda87e74748…` |
 | [DOJ individual file viewer](#doj-individual-file-viewer) | Browse individual files | active | — |
 | [Torrent file kept in this repo](#torrent-file-kept-in-this-repo) | Torrent | active | — |
+| [GeekenDev's original DOJ mirror](#geekendev-s-original-doj-mirror) | HTTP mirror | deprecated | `eeda87e74748…` |
 | [Official DOJ zip](#official-doj-zip) | Official DOJ | deprecated | — |
 
 <a id="community-torrent-vol00005"></a>
@@ -41,15 +41,6 @@ Internet Archive
 
 **SHA256:** `7317e2ad089c82a59378a9c038e964feab246be62ecc24663b741617af3da709`
 
-<a id="geekendev-s-original-doj-mirror"></a>
-### GeekenDev's original DOJ mirror
-
-HTTP mirror · credit: GeekenDev
-
-**Download:** <https://doj-files.geeken.dev/doj_zips/original_archives/DataSet%205.zip>
-
-**SHA256:** `eeda87e747487d718e35b661d2d078ff08f0b0e80107c5f498fce17ae4f298ba`
-
 <a id="doj-individual-file-viewer"></a>
 ### DOJ individual file viewer
 
@@ -69,6 +60,17 @@ Torrent
 **Infohash (from torrent file):** `1deb0669aca054c313493d5f3bf48eed89907470`
 
 Different infohash from the community magnet above but the same total size; likely the same files packaged differently. Not yet cross-checked.
+
+<a id="geekendev-s-original-doj-mirror"></a>
+### GeekenDev's original DOJ mirror
+
+HTTP mirror · *Deprecated* · credit: GeekenDev
+
+**Download:** <https://doj-files.geeken.dev/doj_zips/original_archives/DataSet%205.zip>
+
+**SHA256:** `eeda87e747487d718e35b661d2d078ff08f0b0e80107c5f498fce17ae4f298ba`
+
+Offline since at least 2026-12-04: the `geeken.dev` domain no longer resolves (NXDOMAIN). The SHA256 is kept because it still verifies copies from other sources.
 
 <a id="official-doj-zip"></a>
 ### Official DOJ zip

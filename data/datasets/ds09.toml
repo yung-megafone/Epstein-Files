@@ -71,8 +71,10 @@ Believed to be the only files still missing from what the DOJ actually uploaded 
 kind = "mirror"
 name = "GeekenDev's community-reconstructed DOJ mirror"
 credit = "GeekenDev"
+state = "deprecated"
 url = "https://doj-files.geeken.dev/doj_zips/original_archives/DataSet%209.zip"
 sha256 = "EB3C112A62D326E302BCFC6224CC1D31A5FFF6C5F3BDF9F4EC32089511191922"
+notes = "Offline since at least 2026-12-04: the `geeken.dev` domain no longer resolves (NXDOMAIN). The SHA256 is kept because it still verifies copies from other sources."
 
 [[sources]]
 kind = "doj"

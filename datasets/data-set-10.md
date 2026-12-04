@@ -14,8 +14,8 @@
 |---|---|---|---|
 | [Community torrent](#community-torrent) (recommended) | Torrent | active | `7d6935b1c63f…` |
 | [Internet Archive](#internet-archive) | Internet Archive | active | `7d6935b1c63f…` |
-| [GeekenDev's original DOJ mirror](#geekendev-s-original-doj-mirror) | HTTP mirror | active | `7d6935b1c63f…` |
 | [DOJ individual file viewer](#doj-individual-file-viewer) | Browse individual files | active | — |
+| [GeekenDev's original DOJ mirror](#geekendev-s-original-doj-mirror) | HTTP mirror | deprecated | `7d6935b1c63f…` |
 | [Official DOJ zip](#official-doj-zip) | Official DOJ | deprecated | — |
 
 <a id="community-torrent"></a>
@@ -42,15 +42,6 @@ Internet Archive
 
 **SHA256:** `7d6935b1c63ff2f6bcabdd024ebc2a770f90c43b0d57b646fa7cbd4c0abcf846`
 
-<a id="geekendev-s-original-doj-mirror"></a>
-### GeekenDev's original DOJ mirror
-
-HTTP mirror · credit: GeekenDev
-
-**Download:** <https://doj-files.geeken.dev/doj_zips/original_archives/DataSet%2010.zip>
-
-**SHA256:** `7d6935b1c63ff2f6bcabdd024ebc2a770f90c43b0d57b646fa7cbd4c0abcf846`
-
 <a id="doj-individual-file-viewer"></a>
 ### DOJ individual file viewer
 
@@ -59,6 +50,17 @@ Browse individual files
 **Download:** <https://www.justice.gov/epstein>
 
 The DOJ still serves files one at a time under `https://www.justice.gov/epstein/files/DataSet%2010/<EFTA number>.<ext>`. Whether that corpus is complete has not been verified.
+
+<a id="geekendev-s-original-doj-mirror"></a>
+### GeekenDev's original DOJ mirror
+
+HTTP mirror · *Deprecated* · credit: GeekenDev
+
+**Download:** <https://doj-files.geeken.dev/doj_zips/original_archives/DataSet%2010.zip>
+
+**SHA256:** `7d6935b1c63ff2f6bcabdd024ebc2a770f90c43b0d57b646fa7cbd4c0abcf846`
+
+Offline since at least 2026-12-04: the `geeken.dev` domain no longer resolves (NXDOMAIN). The SHA256 is kept because it still verifies copies from other sources.
 
 <a id="official-doj-zip"></a>
 ### Official DOJ zip

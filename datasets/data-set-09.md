@@ -15,8 +15,8 @@ Largest and least stable release. The DOJ zip was incomplete and was cut off mid
 | Source | Type | State | SHA256 |
 |---|---|---|---|
 | [@jeefiles' reconstructed Data Set 9](#jeefiles-reconstructed-data-set-9) (recommended) | Torrent | active | `eb3c112a62d3…` |
-| [GeekenDev's community-reconstructed DOJ mirror](#geekendev-s-community-reconstructed-doj-mirror) | HTTP mirror | active | `eb3c112a62d3…` |
 | [DOJ individual file viewer](#doj-individual-file-viewer) | Browse individual files | active | — |
+| [GeekenDev's community-reconstructed DOJ mirror](#geekendev-s-community-reconstructed-doj-mirror) | HTTP mirror | deprecated | `eb3c112a62d3…` |
 | [Official DOJ zip](#official-doj-zip) | Official DOJ | deprecated | — |
 | [@t-wilis' reconstructed Data Set 9](#t-wilis-reconstructed-data-set-9) | Torrent | historical | `1472d41d66b0…` |
 | [u/FuckThisSite3's Data Set 9](#u-fuckthissite3-s-data-set-9) | Torrent | historical | `5adc043bcf94…` |
@@ -84,15 +84,6 @@ Believed to be the only files still missing from what the DOJ actually uploaded 
 
 </details>
 
-<a id="geekendev-s-community-reconstructed-doj-mirror"></a>
-### GeekenDev's community-reconstructed DOJ mirror
-
-HTTP mirror · credit: GeekenDev
-
-**Download:** <https://doj-files.geeken.dev/doj_zips/original_archives/DataSet%209.zip>
-
-**SHA256:** `eb3c112a62d326e302bcfc6224cc1d31a5fff6c5f3bdf9f4ec32089511191922`
-
 <a id="doj-individual-file-viewer"></a>
 ### DOJ individual file viewer
 
@@ -101,6 +92,17 @@ Browse individual files
 **Download:** <https://www.justice.gov/epstein>
 
 The DOJ still serves files one at a time under `https://www.justice.gov/epstein/files/DataSet%209/<EFTA number>.<ext>`. Whether that corpus is complete has not been verified.
+
+<a id="geekendev-s-community-reconstructed-doj-mirror"></a>
+### GeekenDev's community-reconstructed DOJ mirror
+
+HTTP mirror · *Deprecated* · credit: GeekenDev
+
+**Download:** <https://doj-files.geeken.dev/doj_zips/original_archives/DataSet%209.zip>
+
+**SHA256:** `eb3c112a62d326e302bcfc6224cc1d31a5fff6c5f3bdf9f4ec32089511191922`
+
+Offline since at least 2026-12-04: the `geeken.dev` domain no longer resolves (NXDOMAIN). The SHA256 is kept because it still verifies copies from other sources.
 
 <a id="official-doj-zip"></a>
 ### Official DOJ zip
