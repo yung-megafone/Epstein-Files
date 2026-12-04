@@ -1,0 +1,67 @@
+# Legislative status of the Epstein Files Transparency Act II.
+# Rendered into docs/efta-ii.md by scripts/build.py.
+#
+# The lookup key is congress + type + number, never the title: H.R. 185 was introduced in
+# 2025 as the unrelated "Responsible Legislating Act" and was later used as the vehicle for
+# EFTA II, and H.R. 9694 is a separate bill with the same short title.
+#
+# Rules:
+# - Only record a milestone (presentment, veto, enactment) when an official record confirms it.
+# - Enactment changes legislative status only. It is not a file release, so nothing here
+#   creates or enables a data set. Leave public_release_date unset until the DOJ publishes.
+# - Events are append-only. scripts/refresh_bill.py stores raw Congress.gov actions in
+#   hr185-119.actions.json; promote a milestone into this file by hand once it is confirmed.
+
+as_of = 2026-12-04
+congress = 119
+type = "hr"
+number = 185
+short_title = "Epstein Files Transparency Act II"
+official_title = "To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes."
+introduced_title = "Responsible Legislating Act"
+stage = "passed_both_chambers"   # introduced | passed_house | passed_senate | passed_both_chambers | presented | vetoed | enacted | failed
+# presented_on =
+# enacted_on =
+# public_law =
+# public_release_date =          # set only from DOJ evidence; enactment alone does not set it
+summary = """
+Amends the original act (Public Law 119-38) to add court enforcement. Victims and state attorneys general could sue over unlawful withholding or redaction. A Member of Congress could sue if the DOJ does not give them unredacted access within 7 calendar days of a written request, or does not remedy or justify an alleged violation within 30 calendar days of written notice. The bill also bars common-law privileges as grounds for withholding. **It sets no date for any public release of files.**
+"""
+
+[[events]]
+date = 2026-12-01
+event = "Passed House"
+text = "On motion to suspend the rules and pass, as amended: passed 419–4 (10 not voting), Roll Call 333."
+source = "https://clerk.house.gov/Votes/2026333"
+
+[[events]]
+date = 2026-12-02
+event = "Passed Senate"
+text = "Passed by unanimous consent, without amendment: \"The bill (H.R. 185) was ordered to a third reading, was read the third time, and passed.\" Congressional Record S5902."
+source = "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/pdf/CREC-2026-12-02-pt1-PgS5902-2.pdf"
+
+[[events]]
+date = 2026-12-03
+event = "Senate message received in House"
+text = "10:16 AM: \"The House received a message from the Senate. The Senate passed S. 1433, S. 1552, S. 2357, S. 5463, and H.R. 185.\""
+source = "https://clerk.house.gov/Home/ViewFloorActions"
+
+[[related]]
+label = "H.R. 185 as passed by the House (text)"
+url = "https://www.govinfo.gov/content/pkg/BILLS-119hr185eh/html/BILLS-119hr185eh.htm"
+
+[[related]]
+label = "H.R. 185 as introduced: unrelated \"Responsible Legislating Act\" (Jan 3, 2025)"
+url = "https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/html/BILLS-119hr185ih.htm"
+
+[[related]]
+label = "H.R. 9694: separate bill with the same title, introduced July 15, 2026 (not tracked here)"
+url = "https://www.govinfo.gov/app/details/BILLS-119hr9694ih"
+
+[[related]]
+label = "Original Epstein Files Transparency Act: H.R. 4405, Public Law 119-38, approved Nov 19, 2025"
+url = "https://www.govinfo.gov/app/details/PLAW-119publ38"
+
+[[related]]
+label = "Congress.gov action history"
+url = "https://www.congress.gov/bill/119th-congress/house-bill/185/all-actions"

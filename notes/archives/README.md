@@ -349,6 +349,7 @@ This divergence is intentional and documented.
 5. Larger community reconstructions (~140 GB)
 6. Structured dataset aggregation (Leonard)
 7. Provenance-first canonical corpus established
+8. 2026-12-04: *Epstein Files Transparency Act II* (H.R. 185, 119th Congress) has passed the House (Dec 1, 419–4) and the Senate (Dec 2, unanimous consent) but is not yet law. **No EFTA II corpus exists as of this date**, and Data Sets 1–12 remain the complete indexed release. Tracking plan: [docs/efta-ii.md](../../docs/efta-ii.md)
 
 ---
 

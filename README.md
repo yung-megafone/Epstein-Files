@@ -2,7 +2,7 @@
 
 ![Release](https://img.shields.io/badge/Release-Jan%2030%2C%202026-black?style=for-the-badge)
 ![Type](https://img.shields.io/badge/Type-Archive%20Index%20%2F%20Mirror-lightgrey?style=for-the-badge)
-![Updated](https://img.shields.io/badge/Index%20updated-Feb%2021%2C%202026-blue?style=for-the-badge)
+![Updated](https://img.shields.io/badge/Index%20updated-Dec%204%2C%202026-blue?style=for-the-badge)
 
 A community index of every known download source for the **Epstein Files** data sets released by the U.S. Department of Justice. The data sets are preserved as released, except for documented recoveries. It covers official DOJ links, torrents, Internet Archive copies and independent mirrors, with hashes, so the files stay available and verifiable if official links break.
 
@@ -15,6 +15,9 @@ A community index of every known download source for the **Epstein Files** data 
 ---
 
 ## Data sets
+
+> [!NOTE]
+> **No EFTA II corpus exists as of December 4, 2026.** The *Epstein Files Transparency Act II* (H.R. 185) passed Congress on December 2 but is not yet law, and it sets no public release date. No files have been released under it. Everything below is from the original release. Status and tracking plan: [docs/efta-ii.md](docs/efta-ii.md).
 
 Torrents are recommended: they resume cleanly, avoid throttling, and keep the files alive. Open a data set for every source, full magnet links, hashes and notes.
 
@@ -54,7 +57,7 @@ More, including what *not* to submit: [CONTRIBUTING.md](CONTRIBUTING.md).
 |---|---|
 | [`datasets/`](datasets/) | One page per data set: every source, magnet, hash and note. Generated from `data/`. |
 | [`data/`](data/) | The source of truth: one `.toml` file per data set. Edit these, not the pages. |
-| [`docs/`](docs/) | Download and verification guides. |
+| [`docs/`](docs/) | Download and verification guides, and [EFTA II tracking](docs/efta-ii.md). |
 | [`notes/`](notes/) | Archival record, Data Set 9 reconstruction notes, checksums and analysis files. |
 | [`Torrent Files/`](Torrent%20Files/) | `.torrent` files for direct download. |
 | [`STRUCTURE.md`](STRUCTURE.md) | Naming and packaging rules for raw, full and pdf-only archives. |

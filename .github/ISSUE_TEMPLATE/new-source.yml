@@ -12,7 +12,7 @@ body:
     id: dataset
     attributes:
       label: Data set
-      options: ["Data Set 1", "Data Set 2", "Data Set 3", "Data Set 4", "Data Set 5", "Data Set 6", "Data Set 7", "Data Set 8", "Data Set 9", "Data Set 10", "Data Set 11", "Data Set 12", "Multiple / collection", "Other public release (FOIA, court records, etc.)"]
+      options: ["Data Set 1", "Data Set 2", "Data Set 3", "Data Set 4", "Data Set 5", "Data Set 6", "Data Set 7", "Data Set 8", "Data Set 9", "Data Set 10", "Data Set 11", "Data Set 12", "Multiple / collection", "New release (EFTA II or later)", "Other public release (FOIA, court records, etc.)"]
     validations: { required: true }
   - type: dropdown
     id: kind
@@ -47,7 +47,7 @@ body:
     id: completeness
     attributes:
       label: How does it compare to the original release?
-      options: ["Identical to the original DOJ zip", "Fewer redactions than current DOJ copy", "Reconstructed / more complete", "Partial", "Repackaged (same files, different structure)", "Not sure"]
+      options: ["Identical to the original DOJ zip", "Fewer redactions than current DOJ copy", "Reissued by DOJ with redactions changed", "Reconstructed / more complete", "Partial", "Repackaged (same files, different structure)", "Not sure"]
     validations: { required: true }
   - type: textarea
     id: provenance

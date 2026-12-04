@@ -56,3 +56,5 @@ Then run `python3 scripts/build.py` and commit both the `.toml` and the regenera
 Sources are listed recommended first, then active, deprecated and historical. Nothing gets deleted: mark it `historical` instead. That keeps the append-only promise of the [archival record](../notes/archives/README.md).
 
 `collections.toml` holds bundles that span several data sets, with the same source fields.
+
+`legislation/efta-ii.toml` tracks the legislative status of the Epstein Files Transparency Act II (H.R. 185, 119th Congress) and is rendered into [`docs/efta-ii.md`](../docs/efta-ii.md). It is status only: it never creates a data set, and `public_release_date` stays unset until the DOJ publishes. `python3 scripts/refresh_bill.py` (needs `CONGRESS_API_KEY`) appends the official Congress.gov actions to `legislation/hr185-119.actions.json`. Milestones are promoted into the TOML by hand once confirmed.
