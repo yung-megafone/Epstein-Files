@@ -125,3 +125,10 @@ size = "93.1 GB"
 state = "historical"
 torrent_file = "Torrent Files/DataSet_9.tar.xz.torrent"
 notes = "Not documented anywhere else in the repo. Origin unknown."
+
+[[sources]]
+kind = "mirror"
+name = "DDoSecrets mirror"
+credit = "Distributed Denial of Secrets"
+url = "https://data.ddosecrets.org/Epstein%20files/Jeffrey%20Epstein/Epstein%20Files%20Transparency%20Act%20%28H.R.4405%29/DataSet%209.7z"
+notes = "107,497,888,139 bytes, `.7z`. DDoSecrets' own reconstruction of Data Set 9, not the same file as the torrents above. Its completeness relative to them has not been compared. Not yet hash-verified against the other sources listed here. Please report the SHA256 if you download it."

@@ -6,7 +6,7 @@
 
 | Status | Size | Sources |
 |---|---|---|
-| Available | 51.2 MB | 6 |
+| Available | 51.2 MB | 7 |
 
 ## Sources
 
@@ -16,6 +16,7 @@
 | [Internet Archive](#internet-archive) | Internet Archive | active | `d54d26d94127…` |
 | [DOJ individual file viewer](#doj-individual-file-viewer) | Browse individual files | active | — |
 | [Torrent file kept in this repo](#torrent-file-kept-in-this-repo) | Torrent | active | — |
+| [DDoSecrets mirror](#ddosecrets-mirror) | HTTP mirror | active | — |
 | [GeekenDev's original DOJ mirror](#geekendev-s-original-doj-mirror) | HTTP mirror | deprecated | `4ed74dcce6d7…` |
 | [Official DOJ zip](#official-doj-zip) | Official DOJ | deprecated | — |
 
@@ -60,6 +61,15 @@ Torrent
 **Infohash (from torrent file):** `05e7b8aefd91cefcbe28a8788d3ad4a0db47d5e2`
 
 Different infohash from the community magnet above but the same total size; likely the same files packaged differently. Not yet cross-checked.
+
+<a id="ddosecrets-mirror"></a>
+### DDoSecrets mirror
+
+HTTP mirror · credit: Distributed Denial of Secrets
+
+**Download:** <https://data.ddosecrets.org/Epstein%20files/Jeffrey%20Epstein/Epstein%20Files%20Transparency%20Act%20%28H.R.4405%29/DataSet%206.zip>
+
+Not yet hash-verified against the other sources listed here. Please report the SHA256 if you download it.
 
 <a id="geekendev-s-original-doj-mirror"></a>
 ### GeekenDev's original DOJ mirror

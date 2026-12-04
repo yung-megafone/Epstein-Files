@@ -6,7 +6,7 @@
 
 | Status | Size | Sources |
 |---|---|---|
-| Available (3 files missing from DOJ zip) | 114.1 MB | 5 |
+| Available (3 files missing from DOJ zip) | 114.1 MB | 6 |
 
 ## Sources
 
@@ -15,6 +15,7 @@
 | [Community torrent (VOL00012)](#community-torrent-vol00012) (recommended) | Torrent | active | `b5314b7efca9…` |
 | [Internet Archive](#internet-archive) | Internet Archive | active | `b5314b7efca9…` |
 | [DOJ individual file viewer](#doj-individual-file-viewer) | Browse individual files | active | — |
+| [DDoSecrets mirror](#ddosecrets-mirror) | HTTP mirror | active | — |
 | [GeekenDev's original DOJ mirror](#geekendev-s-original-doj-mirror) | HTTP mirror | deprecated | `b5314b7efca9…` |
 | [Official DOJ zip](#official-doj-zip) | Official DOJ | deprecated | — |
 
@@ -48,6 +49,15 @@ Browse individual files
 **Download:** <https://www.justice.gov/epstein>
 
 The DOJ still serves files one at a time under `https://www.justice.gov/epstein/files/DataSet%2012/<EFTA number>.<ext>`. Whether that corpus is complete has not been verified.
+
+<a id="ddosecrets-mirror"></a>
+### DDoSecrets mirror
+
+HTTP mirror · credit: Distributed Denial of Secrets
+
+**Download:** <https://data.ddosecrets.org/Epstein%20files/Jeffrey%20Epstein/Epstein%20Files%20Transparency%20Act%20%28H.R.4405%29/DataSet%2012.zip>
+
+Not yet hash-verified against the other sources listed here. Please report the SHA256 if you download it.
 
 <a id="geekendev-s-original-doj-mirror"></a>
 ### GeekenDev's original DOJ mirror

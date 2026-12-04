@@ -44,3 +44,17 @@ kind = "torrent"
 name = "Torrent file kept in this repo"
 torrent_file = "Torrent Files/DataSet 8.torrent"
 notes = "Different infohash from the community magnet above but the same total size; likely the same files packaged differently. Not yet cross-checked."
+
+[[sources]]
+kind = "mirror"
+name = "DDoSecrets mirror (DOJ original copy)"
+credit = "Distributed Denial of Secrets"
+url = "https://data.ddosecrets.org/Epstein%20files/Jeffrey%20Epstein/Epstein%20Files%20Transparency%20Act%20%28H.R.4405%29/DataSet%208%20%28DOJ%20original%20copy%29.zip"
+notes = "10,668,433,078 bytes. The zip as first released by the DOJ. Not yet hash-verified against the other sources listed here. Please report the SHA256 if you download it."
+
+[[sources]]
+kind = "mirror"
+name = "DDoSecrets mirror (DOJ replacement copy)"
+credit = "Distributed Denial of Secrets"
+url = "https://data.ddosecrets.org/Epstein%20files/Jeffrey%20Epstein/Epstein%20Files%20Transparency%20Act%20%28H.R.4405%29/DataSet%208%20%28DOJ%20replacement%20copy%29.zip"
+notes = "10,688,448,962 bytes. The DOJ's later re-release of Data Set 8, which may be more heavily redacted. Not yet hash-verified against the other sources listed here. Please report the SHA256 if you download it."

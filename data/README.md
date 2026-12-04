@@ -58,3 +58,5 @@ Sources are listed recommended first, then active, deprecated and historical. No
 `collections.toml` holds bundles that span several data sets, with the same source fields.
 
 `legislation/efta-ii.toml` tracks the legislative status of the Epstein Files Transparency Act II (H.R. 185, 119th Congress) and is rendered into [`docs/efta-ii.md`](../docs/efta-ii.md). It is status only: it never creates a data set, and `public_release_date` stays unset until the DOJ publishes. `python3 scripts/refresh_bill.py` (needs `CONGRESS_API_KEY`) appends the official Congress.gov actions to `legislation/hr185-119.actions.json`. Milestones are promoted into the TOML by hand once confirmed.
+
+`resources.toml` lists third-party search sites, OCR text, tools and related archives, and is rendered into [`docs/resources.md`](../docs/resources.md). Each entry needs `category` (`search` · `ocr` · `tools` · `community` · `archives`), `name`, `url` or `magnet`, and `checked` (the date the link was last confirmed). Dead entries get `state = "offline"` instead of being deleted.

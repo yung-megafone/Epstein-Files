@@ -6,7 +6,7 @@
 
 | Status | Size | Sources |
 |---|---|---|
-| Available | 25.55 GB (zip) | 4 |
+| Available | 25.55 GB (zip) | 5 |
 
 ## Sources
 
@@ -14,6 +14,7 @@
 |---|---|---|---|
 | [Community torrent](#community-torrent) (recommended) | Torrent | active | `9714273b9e32…` |
 | [DOJ individual file viewer](#doj-individual-file-viewer) | Browse individual files | active | — |
+| [DDoSecrets mirror](#ddosecrets-mirror) | HTTP mirror | active | — |
 | [GeekenDev's original DOJ mirror](#geekendev-s-original-doj-mirror) | HTTP mirror | deprecated | `9714273b9e32…` |
 | [Official DOJ zip](#official-doj-zip) | Official DOJ | deprecated | — |
 
@@ -40,6 +41,15 @@ Browse individual files
 **Download:** <https://www.justice.gov/epstein>
 
 The DOJ still serves files one at a time under `https://www.justice.gov/epstein/files/DataSet%2011/<EFTA number>.<ext>`. Whether that corpus is complete has not been verified.
+
+<a id="ddosecrets-mirror"></a>
+### DDoSecrets mirror
+
+HTTP mirror · credit: Distributed Denial of Secrets
+
+**Download:** <https://data.ddosecrets.org/Epstein%20files/Jeffrey%20Epstein/Epstein%20Files%20Transparency%20Act%20%28H.R.4405%29/DataSet%2011.zip>
+
+27,441,913,130 bytes, the same byte count as the zip in [`DataSet 11.zip.torrent`](../Torrent%20Files/DataSet%2011.zip.torrent). SHA256 not yet confirmed.
 
 <a id="geekendev-s-original-doj-mirror"></a>
 ### GeekenDev's original DOJ mirror

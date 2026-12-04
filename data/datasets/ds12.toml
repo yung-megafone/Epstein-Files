@@ -49,3 +49,10 @@ kind = "viewer"
 name = "DOJ individual file viewer"
 url = "https://www.justice.gov/epstein"
 notes = "The DOJ still serves files one at a time under `https://www.justice.gov/epstein/files/DataSet%2012/<EFTA number>.<ext>`. Whether that corpus is complete has not been verified."
+
+[[sources]]
+kind = "mirror"
+name = "DDoSecrets mirror"
+credit = "Distributed Denial of Secrets"
+url = "https://data.ddosecrets.org/Epstein%20files/Jeffrey%20Epstein/Epstein%20Files%20Transparency%20Act%20%28H.R.4405%29/DataSet%2012.zip"
+notes = "Not yet hash-verified against the other sources listed here. Please report the SHA256 if you download it."

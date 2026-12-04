@@ -6,7 +6,7 @@
 
 | Status | Size | Sources |
 |---|---|---|
-| Available | 10.67 GB | 6 |
+| Available | 10.67 GB | 8 |
 
 ## Sources
 
@@ -16,6 +16,8 @@
 | [Internet Archive](#internet-archive) | Internet Archive | active | `8cb7345bf7a0…` |
 | [DOJ individual file viewer](#doj-individual-file-viewer) | Browse individual files | active | — |
 | [Torrent file kept in this repo](#torrent-file-kept-in-this-repo) | Torrent | active | — |
+| [DDoSecrets mirror (DOJ original copy)](#ddosecrets-mirror-doj-original-copy) | HTTP mirror | active | — |
+| [DDoSecrets mirror (DOJ replacement copy)](#ddosecrets-mirror-doj-replacement-copy) | HTTP mirror | active | — |
 | [GeekenDev's original DOJ mirror](#geekendev-s-original-doj-mirror) | HTTP mirror | deprecated | `558010b96b79…` |
 | [Official DOJ zip](#official-doj-zip) | Official DOJ | deprecated | — |
 
@@ -60,6 +62,24 @@ Torrent
 **Infohash (from torrent file):** `c3a522d6810ee717a2c7e2ef705163e297d34b72`
 
 Different infohash from the community magnet above but the same total size; likely the same files packaged differently. Not yet cross-checked.
+
+<a id="ddosecrets-mirror-doj-original-copy"></a>
+### DDoSecrets mirror (DOJ original copy)
+
+HTTP mirror · credit: Distributed Denial of Secrets
+
+**Download:** <https://data.ddosecrets.org/Epstein%20files/Jeffrey%20Epstein/Epstein%20Files%20Transparency%20Act%20%28H.R.4405%29/DataSet%208%20%28DOJ%20original%20copy%29.zip>
+
+10,668,433,078 bytes. The zip as first released by the DOJ. Not yet hash-verified against the other sources listed here. Please report the SHA256 if you download it.
+
+<a id="ddosecrets-mirror-doj-replacement-copy"></a>
+### DDoSecrets mirror (DOJ replacement copy)
+
+HTTP mirror · credit: Distributed Denial of Secrets
+
+**Download:** <https://data.ddosecrets.org/Epstein%20files/Jeffrey%20Epstein/Epstein%20Files%20Transparency%20Act%20%28H.R.4405%29/DataSet%208%20%28DOJ%20replacement%20copy%29.zip>
+
+10,688,448,962 bytes. The DOJ's later re-release of Data Set 8, which may be more heavily redacted. Not yet hash-verified against the other sources listed here. Please report the SHA256 if you download it.
 
 <a id="geekendev-s-original-doj-mirror"></a>
 ### GeekenDev's original DOJ mirror

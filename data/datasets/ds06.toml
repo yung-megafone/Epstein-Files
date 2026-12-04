@@ -44,3 +44,10 @@ kind = "torrent"
 name = "Torrent file kept in this repo"
 torrent_file = "Torrent Files/DataSet 6.torrent"
 notes = "Different infohash from the community magnet above but the same total size; likely the same files packaged differently. Not yet cross-checked."
+
+[[sources]]
+kind = "mirror"
+name = "DDoSecrets mirror"
+credit = "Distributed Denial of Secrets"
+url = "https://data.ddosecrets.org/Epstein%20files/Jeffrey%20Epstein/Epstein%20Files%20Transparency%20Act%20%28H.R.4405%29/DataSet%206.zip"
+notes = "Not yet hash-verified against the other sources listed here. Please report the SHA256 if you download it."

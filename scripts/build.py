@@ -21,12 +21,20 @@ OUT = ROOT / "datasets"
 README = ROOT / "README.md"
 EFTA_II = ROOT / "docs" / "efta-ii.md"
 BILL = DATA / "legislation" / "efta-ii.toml"
+RESOURCES = DATA / "resources.toml"
+RESOURCES_PAGE = ROOT / "docs" / "resources.md"
 REPO_URL = "https://github.com/yung-megafone/Epstein-Files"
 NEW_SOURCE_URL = f"{REPO_URL}/issues/new?template=new-source.yml"
 
 KINDS = {"torrent": "Torrent", "archive-org": "Internet Archive", "mirror": "HTTP mirror", "doj": "Official DOJ", "viewer": "Browse individual files"}
 STATES = {"active", "deprecated", "historical"}
 STATUSES = {"available": "Available", "partial": "Partial", "missing": "Missing"}
+CATEGORIES = {"search": ("Search sites", "Search inside the documents in your browser."),
+              "ocr": ("OCR and text datasets", "Extracted text you can download and search yourself."),
+              "tools": ("Tools", "Software for working with the files or the extracted text."),
+              "community": ("Community research", "Places where people transcribe and discuss the material."),
+              "archives": ("Related archives", "Other public material beyond Data Sets 1–12.")}
+RESOURCE_STATES = {"active", "offline"}
 STAGES = {"introduced": "Introduced", "passed_house": "Passed House", "passed_senate": "Passed Senate",
           "passed_both_chambers": "Passed both chambers, not yet law", "presented": "Presented to the President",
           "vetoed": "Vetoed", "enacted": "Enacted", "failed": "Failed"}
@@ -172,6 +180,38 @@ def load_bill() -> dict | None:
     return b
 
 
+def load_resources() -> list[dict]:
+    if not RESOURCES.exists():
+        return []
+    where = RESOURCES.relative_to(ROOT).as_posix()
+    try:
+        res = tomllib.loads(RESOURCES.read_text(encoding="utf-8")).get("resources", [])
+    except tomllib.TOMLDecodeError as e:
+        err(where, f"invalid TOML: {e}")
+        return []
+    for n, r in enumerate(res, 1):
+        w = f"{where} '{r.get('name', n)}'"
+        r.setdefault("state", "active")
+        if not r.get("name"):
+            err(w, "name is required")
+        if r.get("category") not in CATEGORIES:
+            err(w, f"category must be one of {sorted(CATEGORIES)}")
+        if r["state"] not in RESOURCE_STATES:
+            err(w, f"state must be one of {sorted(RESOURCE_STATES)}")
+        if not (r.get("url") or r.get("magnet")):
+            err(w, "needs url or magnet")
+        if r.get("url") and not r["url"].startswith("https://"):
+            err(w, "url must start with https://")
+        if r.get("magnet") and not BTIH_RE.search(r["magnet"]):
+            err(w, "magnet must contain xt=urn:btih:<40 hex>")
+        if not r.get("checked"):
+            err(w, "checked (date last confirmed) is required")
+    names = [r.get("name") for r in res]
+    if len(names) != len(set(names)):
+        err(where, "resource names must be unique")
+    return res
+
+
 # --------------------------------------------------------------------------- rendering helpers
 
 def page_name(d: dict) -> str:
@@ -275,6 +315,43 @@ def render_collections(cols: list[dict]) -> str:
     return "\n".join(out)
 
 
+def render_resources(res: list[dict]) -> str:
+    out = [GENERATED.replace("data/", "data/resources.toml"), "", "# Resources", "",
+           "[← Back to the index](../README.md)", "",
+           "Search sites, extracted text, tools and research built by others on top of the released files. "
+           "None of these are affiliated with this repository or the DOJ, and listing one is not an endorsement. "
+           "OCR and AI output can be wrong, so check anything important against the original document. "
+           "Appearing in these files does not imply wrongdoing; see the [archival disclaimer](../ARCHIVAL_DISCLAIMER.md).", "",
+           f"Know a good resource that isn't here, or found a dead link? [Open an issue]({REPO_URL}/issues/new).", ""]
+    active = [r for r in res if r["state"] == "active"]
+    for cat, (title, blurb) in CATEGORIES.items():
+        items = [r for r in active if r["category"] == cat]
+        if not items:
+            continue
+        out += [f"## {title}", "", blurb, ""]
+        for r in items:
+            meta = [x for x in (r.get("credit") and f"by {r['credit']}",
+                                r.get("issue") and f"[#{r['issue']}]({REPO_URL}/issues/{r['issue']})",
+                                f"checked {r['checked']}") if x]
+            out += [f"### {r['name']}", "", " · ".join(meta), ""]
+            if r.get("url"):
+                out += [f"**Link:** <{r['url']}>", ""]
+            if r.get("magnet"):
+                out += ["**Magnet:**", "", "```text", r["magnet"], "```", ""]
+            if r.get("notes"):
+                out += [r["notes"].strip(), ""]
+    gone = [r for r in res if r["state"] == "offline"]
+    if gone:
+        out += ["## No longer available", "",
+                "Listed so they aren't re-submitted. If one comes back or has moved, please open an issue.", "",
+                "| Resource | Was | Notes | Confirmed offline |", "|---|---|---|---|"]
+        for r in gone:
+            iss = f" ([#{r['issue']}]({REPO_URL}/issues/{r['issue']}))" if r.get("issue") else ""
+            out.append(f"| {r['name']}{iss} | `{r.get('url') or 'magnet'}` | {r.get('notes', '').strip()} | {r['checked']} |")
+        out.append("")
+    return "\n".join(out)
+
+
 def quick_links(d: dict) -> str:
     """Short download shortcuts for the README table."""
     parts = []
@@ -291,7 +368,7 @@ def quick_links(d: dict) -> str:
     return " · ".join(parts) or "—"
 
 
-def render_index(datasets: list[dict], collections: list[dict]) -> str:
+def render_index(datasets: list[dict], collections: list[dict], resources: list[dict] = ()) -> str:
     out = ["| Data set | Size | Status | Quick download | Sources |", "|---|---:|---|---|---|"]
     for d in datasets:
         n = len(d["sources"])
@@ -299,6 +376,9 @@ def render_index(datasets: list[dict], collections: list[dict]) -> str:
                    f"| {quick_links(d)} | [{n} source{'s' if n != 1 else ''} →](datasets/{page_name(d)}) |")
     if collections:
         out += ["", f"Multi-set bundles and reference builds: [Collections](datasets/collections.md) ({len(collections)})."]
+    live = sum(r["state"] == "active" for r in resources)
+    if live:
+        out += ["", f"Search sites, OCR text and research tools built on these files: [Resources](docs/resources.md) ({live})."]
     return "\n".join(out)
 
 
@@ -333,6 +413,7 @@ def main() -> int:
     check = "--check" in sys.argv[1:]
     datasets, collections = load()
     bill = load_bill()
+    resources = load_resources()
     if errors:
         print("Data errors:\n  " + "\n  ".join(errors), file=sys.stderr)
         return 1
@@ -343,7 +424,9 @@ def main() -> int:
         nxt = datasets[i + 1] if i + 1 < len(datasets) else None
         files[OUT / page_name(d)] = render_dataset(d, prev, nxt)
     files[OUT / "collections.md"] = render_collections(collections)
-    files[README] = splice(README.read_text(encoding="utf-8"), "index", render_index(datasets, collections))
+    files[README] = splice(README.read_text(encoding="utf-8"), "index", render_index(datasets, collections, resources))
+    if resources:
+        files[RESOURCES_PAGE] = render_resources(resources)
     if bill:
         files[EFTA_II] = splice(EFTA_II.read_text(encoding="utf-8"), "bill-status", render_bill(bill), "docs/efta-ii.md")
     if errors:

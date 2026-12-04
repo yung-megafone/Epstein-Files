@@ -6,7 +6,7 @@
 
 | Status | Size | Sources |
 |---|---|---|
-| Partial (~99.9% reconstructed) | ~180 GB | 8 |
+| Partial (~99.9% reconstructed) | ~180 GB | 9 |
 
 Largest and least stable release. The DOJ zip was incomplete and was cut off mid-distribution; the community rebuilt it from partial downloads and direct file recovery.
 
@@ -16,6 +16,7 @@ Largest and least stable release. The DOJ zip was incomplete and was cut off mid
 |---|---|---|---|
 | [@jeefiles' reconstructed Data Set 9](#jeefiles-reconstructed-data-set-9) (recommended) | Torrent | active | `eb3c112a62d3…` |
 | [DOJ individual file viewer](#doj-individual-file-viewer) | Browse individual files | active | — |
+| [DDoSecrets mirror](#ddosecrets-mirror) | HTTP mirror | active | — |
 | [GeekenDev's community-reconstructed DOJ mirror](#geekendev-s-community-reconstructed-doj-mirror) | HTTP mirror | deprecated | `eb3c112a62d3…` |
 | [Official DOJ zip](#official-doj-zip) | Official DOJ | deprecated | — |
 | [@t-wilis' reconstructed Data Set 9](#t-wilis-reconstructed-data-set-9) | Torrent | historical | `1472d41d66b0…` |
@@ -92,6 +93,15 @@ Browse individual files
 **Download:** <https://www.justice.gov/epstein>
 
 The DOJ still serves files one at a time under `https://www.justice.gov/epstein/files/DataSet%209/<EFTA number>.<ext>`. Whether that corpus is complete has not been verified.
+
+<a id="ddosecrets-mirror"></a>
+### DDoSecrets mirror
+
+HTTP mirror · credit: Distributed Denial of Secrets
+
+**Download:** <https://data.ddosecrets.org/Epstein%20files/Jeffrey%20Epstein/Epstein%20Files%20Transparency%20Act%20%28H.R.4405%29/DataSet%209.7z>
+
+107,497,888,139 bytes, `.7z`. DDoSecrets' own reconstruction of Data Set 9, not the same file as the torrents above. Its completeness relative to them has not been compared. Not yet hash-verified against the other sources listed here. Please report the SHA256 if you download it.
 
 <a id="geekendev-s-community-reconstructed-doj-mirror"></a>
 ### GeekenDev's community-reconstructed DOJ mirror

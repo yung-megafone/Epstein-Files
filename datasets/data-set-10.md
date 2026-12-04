@@ -6,7 +6,7 @@
 
 | Status | Size | Sources |
 |---|---|---|
-| Available | 78.64 GB (zip) | 5 |
+| Available | 78.64 GB (zip) | 6 |
 
 ## Sources
 
@@ -15,6 +15,7 @@
 | [Community torrent](#community-torrent) (recommended) | Torrent | active | `7d6935b1c63f…` |
 | [Internet Archive](#internet-archive) | Internet Archive | active | `7d6935b1c63f…` |
 | [DOJ individual file viewer](#doj-individual-file-viewer) | Browse individual files | active | — |
+| [DDoSecrets mirror](#ddosecrets-mirror) | HTTP mirror | active | — |
 | [GeekenDev's original DOJ mirror](#geekendev-s-original-doj-mirror) | HTTP mirror | deprecated | `7d6935b1c63f…` |
 | [Official DOJ zip](#official-doj-zip) | Official DOJ | deprecated | — |
 
@@ -50,6 +51,15 @@ Browse individual files
 **Download:** <https://www.justice.gov/epstein>
 
 The DOJ still serves files one at a time under `https://www.justice.gov/epstein/files/DataSet%2010/<EFTA number>.<ext>`. Whether that corpus is complete has not been verified.
+
+<a id="ddosecrets-mirror"></a>
+### DDoSecrets mirror
+
+HTTP mirror · credit: Distributed Denial of Secrets
+
+**Download:** <https://data.ddosecrets.org/Epstein%20files/Jeffrey%20Epstein/Epstein%20Files%20Transparency%20Act%20%28H.R.4405%29/DataSet10.zip>
+
+83,683,535,909 bytes, about 756 MB smaller than the DOJ zip in [`DataSet 10.zip.torrent`](../Torrent%20Files/DataSet%2010.zip.torrent). DDoSecrets says this copy is a reconstruction and some videos were moved to a separate folder ([#32](https://github.com/yung-megafone/Epstein-Files/issues/32)). Not yet hash-verified against the other sources listed here. Please report the SHA256 if you download it.
 
 <a id="geekendev-s-original-doj-mirror"></a>
 ### GeekenDev's original DOJ mirror
