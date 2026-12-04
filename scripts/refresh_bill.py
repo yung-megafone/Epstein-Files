@@ -96,6 +96,10 @@ def main() -> int:
         print("\nPossible milestones. Confirm against the official record, then update efta-ii.toml by hand:")
         for a in hits:
             print(f"  ! {a.get('actionDate')} {a.get('text')}")
+    # In CI, the workflow reads this file to open an issue for a human to confirm.
+    if hits and os.environ.get("MILESTONES_OUT"):
+        Path(os.environ["MILESTONES_OUT"]).write_text(
+            "".join(f"- **{a.get('actionDate')}**: {a.get('text')}\n" for a in hits), encoding="utf-8")
     return 0
 
 

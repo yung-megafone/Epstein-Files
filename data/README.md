@@ -63,10 +63,11 @@ Sources are listed recommended first, then active, deprecated and historical. No
 
 ## Automated updates
 
-A scheduled workflow keeps generated data current. It runs on `main` only, and commits as `github-actions[bot]`.
+Two scheduled workflows keep generated data current. They run on `main` only, and commit as `github-actions[bot]`.
 
 | Workflow | Schedule | What it does |
 |---|---|---|
 | [`swarm-health.yml`](../.github/workflows/swarm-health.yml) | daily | Runs `scripts/swarm_health.py`. It scrapes public trackers for every torrent in `data/` and writes `swarm.json` (seeders, leechers, health). The file is only rewritten when a torrent's health level changes (none / low / healthy, low being under 5 seeders) or the numbers are a week old, so it doesn't commit every day. The counts are the highest any one tracker reports; DHT-only peers are not counted. |
+| [`bill-status.yml`](../.github/workflows/bill-status.yml) | every 6 hours | Runs `scripts/refresh_bill.py` and commits new official actions to `legislation/hr185-119.actions.json`. If a new action looks like a milestone (presented, signed, vetoed, became law), it opens an issue so a person can confirm it and update `efta-ii.toml`. It needs a repository secret named `CONGRESS_API_KEY` (free from [api.congress.gov](https://api.congress.gov/sign-up/)), and skips cleanly without one. |
 
-It can also be run by hand from the Actions tab (*Run workflow*).
+Both can also be run by hand from the Actions tab (*Run workflow*).
