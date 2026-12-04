@@ -9,6 +9,7 @@ No dependencies beyond the Python 3.11+ standard library.
 from __future__ import annotations
 
 import hashlib
+import json
 import re
 import sys
 import tomllib
@@ -23,6 +24,9 @@ EFTA_II = ROOT / "docs" / "efta-ii.md"
 BILL = DATA / "legislation" / "efta-ii.toml"
 RESOURCES = DATA / "resources.toml"
 RESOURCES_PAGE = ROOT / "docs" / "resources.md"
+SWARM = DATA / "swarm.json"
+LOW_SEEDS = 5
+HEALTH = {"healthy": "healthy", "low": "low", "none": "no seeders seen"}
 REPO_URL = "https://github.com/yung-megafone/Epstein-Files"
 NEW_SOURCE_URL = f"{REPO_URL}/issues/new?template=new-source.yml"
 
@@ -44,6 +48,7 @@ SHA256_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 BTIH_RE = re.compile(r"xt=urn:btih:([0-9a-fA-F]{40})")
 
 errors: list[str] = []
+swarm: dict = {}   # loaded in main(); read by the renderers
 
 
 def err(where: str, msg: str) -> None:
@@ -212,6 +217,31 @@ def load_resources() -> list[dict]:
     return res
 
 
+def load_swarm() -> dict:
+    """data/swarm.json, written by scripts/swarm_health.py. Optional."""
+    if not SWARM.exists():
+        return {}
+    try:
+        s = json.loads(SWARM.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        err("data/swarm.json", f"invalid JSON: {e}")
+        return {}
+    for h, t in s.get("torrents", {}).items():
+        if not re.fullmatch(r"[0-9a-f]{40}", h) or t.get("health") not in HEALTH:
+            err("data/swarm.json", f"bad entry {h}")
+    return s
+
+
+def infohash(s: dict) -> str | None:
+    """v1 infohash of a source or resource, from its magnet or its .torrent file."""
+    m = BTIH_RE.search(s.get("magnet", ""))
+    return m.group(1).lower() if m else s.get("_infohash")
+
+
+def health(seeders: int) -> str:
+    return "none" if seeders == 0 else "low" if seeders < LOW_SEEDS else "healthy"
+
+
 # --------------------------------------------------------------------------- rendering helpers
 
 def page_name(d: dict) -> str:
@@ -237,6 +267,27 @@ def ordered(sources: list[dict]) -> list[dict]:
     return sorted(sources, key=lambda s: (not s.get("recommended"), rank[s["state"]]))
 
 
+def swarm_line(s: dict) -> list[str]:
+    t = swarm.get("torrents", {}).get(infohash(s) or "")
+    if not t:
+        return []
+    se, le = t["seeders"], t["leechers"]
+    return [f"**Swarm:** {se} seeder{'s' * (se != 1)} · {le} leecher{'s' * (le != 1)} ({HEALTH[t['health']]}; "
+            f"tracker counts as of {swarm['checked']}, a lower bound)", ""]
+
+
+def swarm_cell(d: dict) -> str:
+    """Seeders on the recommended torrent, else the best active torrent, for the README table."""
+    srcs = [s for s in d["sources"] if s["state"] == "active" and infohash(s)]
+    rec = [s for s in srcs if s.get("recommended")]
+    ts = [swarm.get("torrents", {}).get(infohash(s)) for s in (rec or srcs)]
+    ts = [t for t in ts if t]
+    if not ts:
+        return "—"
+    t = max(ts, key=lambda t: t["seeders"])
+    return str(t["seeders"]) if t["health"] == "healthy" else f"{t['seeders']} ({HEALTH[t['health']]})"
+
+
 def render_source(s: dict, i: int, rel: str) -> list[str]:
     tags = [KINDS[s["kind"]]]
     if s.get("recommended"):
@@ -260,6 +311,7 @@ def render_source(s: dict, i: int, rel: str) -> list[str]:
         out += [f"**SHA256:** `{s['sha256'].lower()}`", ""]
     if s.get("_infohash") and not s.get("magnet"):
         out += [f"**Infohash (from torrent file):** `{s['_infohash']}`", ""]
+    out += swarm_line(s)
     if s.get("notes"):
         out += [s["notes"].strip(), ""]
     if s.get("details"):
@@ -337,7 +389,7 @@ def render_resources(res: list[dict]) -> str:
             if r.get("url"):
                 out += [f"**Link:** <{r['url']}>", ""]
             if r.get("magnet"):
-                out += ["**Magnet:**", "", "```text", r["magnet"], "```", ""]
+                out += ["**Magnet:**", "", "```text", r["magnet"], "```", ""] + swarm_line(r)
             if r.get("notes"):
                 out += [r["notes"].strip(), ""]
     gone = [r for r in res if r["state"] == "offline"]
@@ -369,16 +421,21 @@ def quick_links(d: dict) -> str:
 
 
 def render_index(datasets: list[dict], collections: list[dict], resources: list[dict] = ()) -> str:
-    out = ["| Data set | Size | Status | Quick download | Sources |", "|---|---:|---|---|---|"]
+    seeds = bool(swarm.get("torrents"))
+    out = ["| Data set | Size | Status | Quick download |" + (" Seeders |" if seeds else "") + " Sources |",
+           "|---|---:|---|---|" + ("---:|" if seeds else "") + "---|"]
     for d in datasets:
         n = len(d["sources"])
         out.append(f"| [**{d['title']}**](datasets/{page_name(d)}) | {d['size']} | {status_label(d)} "
-                   f"| {quick_links(d)} | [{n} source{'s' if n != 1 else ''} →](datasets/{page_name(d)}) |")
+                   f"| {quick_links(d)} |" + (f" {swarm_cell(d)} |" if seeds else "") + f" [{n} source{'s' if n != 1 else ''} →](datasets/{page_name(d)}) |")
     if collections:
         out += ["", f"Multi-set bundles and reference builds: [Collections](datasets/collections.md) ({len(collections)})."]
     live = sum(r["state"] == "active" for r in resources)
     if live:
         out += ["", f"Search sites, OCR text and research tools built on these files: [Resources](docs/resources.md) ({live})."]
+    if seeds:
+        out += ["", f"Seeders: highest count reported by public trackers on {swarm['checked']}, for the recommended torrent. "
+                "Peers using only DHT aren't counted, so the real number is usually higher. Updated automatically."]
     return "\n".join(out)
 
 
@@ -414,6 +471,7 @@ def main() -> int:
     datasets, collections = load()
     bill = load_bill()
     resources = load_resources()
+    swarm.update(load_swarm())
     if errors:
         print("Data errors:\n  " + "\n  ".join(errors), file=sys.stderr)
         return 1

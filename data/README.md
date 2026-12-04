@@ -60,3 +60,13 @@ Sources are listed recommended first, then active, deprecated and historical. No
 `legislation/efta-ii.toml` tracks the legislative status of the Epstein Files Transparency Act II (H.R. 185, 119th Congress) and is rendered into [`docs/efta-ii.md`](../docs/efta-ii.md). It is status only: it never creates a data set, and `public_release_date` stays unset until the DOJ publishes. `python3 scripts/refresh_bill.py` (needs `CONGRESS_API_KEY`) appends the official Congress.gov actions to `legislation/hr185-119.actions.json`. Milestones are promoted into the TOML by hand once confirmed.
 
 `resources.toml` lists third-party search sites, OCR text, tools and related archives, and is rendered into [`docs/resources.md`](../docs/resources.md). Each entry needs `category` (`search` · `ocr` · `tools` · `community` · `archives`), `name`, `url` or `magnet`, and `checked` (the date the link was last confirmed). Dead entries get `state = "offline"` instead of being deleted.
+
+## Automated updates
+
+A scheduled workflow keeps generated data current. It runs on `main` only, and commits as `github-actions[bot]`.
+
+| Workflow | Schedule | What it does |
+|---|---|---|
+| [`swarm-health.yml`](../.github/workflows/swarm-health.yml) | daily | Runs `scripts/swarm_health.py`. It scrapes public trackers for every torrent in `data/` and writes `swarm.json` (seeders, leechers, health). The file is only rewritten when a torrent's health level changes (none / low / healthy, low being under 5 seeders) or the numbers are a week old, so it doesn't commit every day. The counts are the highest any one tracker reports; DHT-only peers are not counted. |
+
+It can also be run by hand from the Actions tab (*Run workflow*).

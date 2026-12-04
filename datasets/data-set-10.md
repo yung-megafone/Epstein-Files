@@ -34,6 +34,8 @@ magnet:?xt=urn:btih:d509cc4ca1a415a9ba3b6cb920f67c44aed7fe1f&dn=DataSet%2010.zip
 
 **SHA256:** `7d6935b1c63ff2f6bcabdd024ebc2a770f90c43b0d57b646fa7cbd4c0abcf846`
 
+**Swarm:** 39 seeders · 11 leechers (healthy; tracker counts as of 2026-12-04, a lower bound)
+
 <a id="internet-archive"></a>
 ### Internet Archive
 
