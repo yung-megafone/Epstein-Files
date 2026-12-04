@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How to download and verify
+    url: https://github.com/yung-megafone/Epstein-Files/blob/main/docs/download-guide.md
+    about: Torrent setup, mirrors, and checking hashes.

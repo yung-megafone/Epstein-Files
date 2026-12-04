@@ -1,0 +1,40 @@
+id = 11
+title = "Data Set 11"
+size = "25.55 GB (zip)"
+status = "available"
+
+[[sources]]
+kind = "torrent"
+name = "Community torrent"
+recommended = true
+torrent_file = "Torrent Files/DataSet 11.zip.torrent"
+magnet = "magnet:?xt=urn:btih:59975667f8bdd5baf9945b0e2db8a57d52d32957&xt=urn:btmh:12200ab9e7614c13695fe17c71baedec717b6294a34dfa243a614602b87ec06453ad&dn=DataSet%2011.zip&xl=27441913130&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.srv00.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.filemail.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Frun.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.dstud.io%3A6969%2Fannounce&tr=udp%3A%2F%2Fleet-tracker.moe%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.pmman.tech%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeblog.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwww.torrentsnipe.info%3A2701%2Fannounce&tr=http%3A%2F%2Fwww.genesis-sp.org%3A2710%2Fannounce"
+sha256 = "9714273B9E325F0A1F406063C795DB32F5DA2095B75E602D4C4FBABA5DE3ED80"
+
+[[sources]]
+kind = "mirror"
+name = "GeekenDev's original DOJ mirror"
+credit = "GeekenDev"
+state = "deprecated"
+url = "https://doj-files.geeken.dev/doj_zips/original_archives/DataSet%2011.zip"
+sha256 = "9714273B9E325F0A1F406063C795DB32F5DA2095B75E602D4C4FBABA5DE3ED80"
+notes = "Offline since at least 2026-12-04: the `geeken.dev` domain no longer resolves (NXDOMAIN). The SHA256 is kept because it still verifies copies from other sources."
+
+[[sources]]
+kind = "doj"
+name = "Official DOJ zip"
+state = "deprecated"
+url = "https://www.justice.gov/epstein/files/DataSet%2011.zip"
+
+[[sources]]
+kind = "viewer"
+name = "DOJ individual file viewer"
+url = "https://www.justice.gov/epstein"
+notes = "The DOJ still serves files one at a time under `https://www.justice.gov/epstein/files/DataSet%2011/<EFTA number>.<ext>`. Whether that corpus is complete has not been verified."
+
+[[sources]]
+kind = "mirror"
+name = "DDoSecrets mirror"
+credit = "Distributed Denial of Secrets"
+url = "https://data.ddosecrets.org/Epstein%20files/Jeffrey%20Epstein/Epstein%20Files%20Transparency%20Act%20%28H.R.4405%29/DataSet%2011.zip"
+notes = "27,441,913,130 bytes, the same byte count as the zip in [`DataSet 11.zip.torrent`](../Torrent%20Files/DataSet%2011.zip.torrent). SHA256 not yet confirmed."

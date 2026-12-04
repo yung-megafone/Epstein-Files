@@ -1,0 +1,53 @@
+id = 2
+title = "Data Set 2"
+size = "630 MB"
+status = "available"
+notes = "Updated torrent contains fewer redactions than the later DOJ re-upload."
+references = [ { label = "Less-redacted torrent discussion (#11)", url = "https://github.com/yung-megafone/Epstein-Files/issues/11#issuecomment-3902460186" } ]
+
+[[sources]]
+kind = "torrent"
+name = "Community torrent (VOL00002)"
+recommended = true
+magnet = "magnet:?xt=urn:btih:dd6b5cac7991d34625e4eea1fb2c295c6fbd3adc&dn=VOL00002&xl=662334369"
+sha256 = "62cf3dc6653b62f38171bb1f3771876da4bdc4aa20cae7d24bd12717169723f0"
+
+[[sources]]
+kind = "archive-org"
+name = "Internet Archive"
+url = "https://archive.org/download/data-set-1/DataSet%202.zip"
+sha256 = "24CEBBAEFE9D49BCA57726B5A4B531FF20E6A97C370BA87A7593DD8DBDB77BFF"
+
+[[sources]]
+kind = "mirror"
+name = "GeekenDev's original DOJ mirror"
+credit = "GeekenDev"
+state = "deprecated"
+url = "https://doj-files.geeken.dev/doj_zips/original_archives/DataSet%202.zip"
+sha256 = "62CF3DC6653B62F38171BB1F3771876DA4BDC4AA20CAE7D24BD12717169723F0"
+notes = "Offline since at least 2026-12-04: the `geeken.dev` domain no longer resolves (NXDOMAIN). The SHA256 is kept because it still verifies copies from other sources."
+
+[[sources]]
+kind = "doj"
+name = "Official DOJ zip"
+state = "deprecated"
+url = "https://www.justice.gov/epstein/files/DataSet%202.zip"
+
+[[sources]]
+kind = "viewer"
+name = "DOJ individual file viewer"
+url = "https://www.justice.gov/epstein"
+notes = "The DOJ still serves files one at a time under `https://www.justice.gov/epstein/files/DataSet%202/<EFTA number>.<ext>`. Whether that corpus is complete has not been verified."
+
+[[sources]]
+kind = "torrent"
+name = "Torrent file kept in this repo"
+torrent_file = "Torrent Files/DataSet 2.torrent"
+notes = "Different infohash from the community magnet above but the same total size; likely the same files packaged differently. Not yet cross-checked."
+
+[[sources]]
+kind = "mirror"
+name = "DDoSecrets mirror"
+credit = "Distributed Denial of Secrets"
+url = "https://data.ddosecrets.org/Epstein%20files/Jeffrey%20Epstein/Epstein%20Files%20Transparency%20Act%20%28H.R.4405%29/DataSet%202.zip"
+notes = "Not yet hash-verified against the other sources listed here. Please report the SHA256 if you download it."

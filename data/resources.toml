@@ -1,0 +1,108 @@
+# Third-party tools and derived data: search sites, OCR text, transcriptions, related archives.
+# Rendered into docs/resources.md by scripts/build.py.
+#
+# category: search | ocr | tools | community | archives
+# state:    active (default) | offline (kept so it isn't re-submitted; never deleted)
+# checked:  date the link was last confirmed working (or confirmed dead, for offline)
+# Each entry needs url or magnet. issue = the GitHub issue it was submitted in.
+
+# --------------------------------------------------------------------------- search
+
+[[resources]]
+category = "search"
+name = "Epstein Files Text Archive (epsteind.com)"
+url = "https://epsteind.com/"
+credit = "whogonstopme"
+issue = 38
+checked = 2026-12-04
+notes = "Full-text search over OCR of the DOJ Epstein Library: search any word, exact phrase or EFTA number. Covers Data Sets 1–12 plus court records, FOIA releases and earlier disclosures from the DOJ listing, and every page links back to the original DOJ PDF. Still in progress: about 930,800 of 1,392,879 PDFs as of late November 2026, with Data Set 9 the main gap (69,228 of 531,307 files)."
+
+[[resources]]
+category = "search"
+name = "Are They Involved? (aretheyinvolved.com)"
+url = "https://aretheyinvolved.com/"
+credit = "ferreirafabio"
+issue = 15
+checked = 2026-12-04
+notes = "Name search across DOJ and House Oversight releases, including pages with no text layer. Names are extracted with OCR and a NER model, then validated by an LLM, which also assigns roles and writes summaries. **The roles and summaries are AI-generated and can be wrong.** Check the source document before relying on them, and remember that appearing in these files does not imply wrongdoing."
+
+[[resources]]
+category = "search"
+name = "Eyeswidewoke searchable index"
+state = "offline"
+url = "https://eyeswidewoke.github.io/PDF-FIles/index.html"
+issue = 19
+checked = 2026-12-04
+notes = "Static full-text search and cross-reference site for Data Sets 1–12. The site and its GitHub repository both return 404."
+
+[[resources]]
+category = "search"
+name = "GeekenDev dashboard, search and visual change tracker"
+state = "offline"
+url = "https://justice.geeken.dev/"
+credit = "GeekenDev"
+issue = 27
+checked = 2026-12-04
+notes = "Dataset dashboard, OCR search, and a visual diff tracker for DOJ document changes (`diff-tracker.geeken.dev`). The whole `geeken.dev` domain no longer resolves."
+
+# --------------------------------------------------------------------------- ocr
+
+[[resources]]
+category = "ocr"
+name = "GLM-OCR text of Data Sets 1–12"
+magnet = "magnet:?xt=urn:btih:5b5a7f6290b5e0f7a57d08d9fd16966d4a704a79&dn=epstein-files-ocr-DS1-12.tar.gz"
+credit = "voycey ([certant.ai](https://certant.ai))"
+issue = 26
+checked = 2026-02-22
+notes = "High-accuracy OCR of every file, built to handle poor-quality scans and handwriting. The author reported in February 2026 that some files failed processing and would be reprocessed, so expect gaps. Please seed."
+
+[[resources]]
+category = "ocr"
+name = "ocrmac text of all data sets (CSV)"
+magnet = "magnet:?xt=urn:btih:111a3fb636fefb123bddc9ce64f9a363ebfa88e2&dn=epstein_files_ocr.csv.zip&xl=876636594&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce"
+credit = "PeopleCallHimThomas"
+issue = 35
+checked = 2026-03-26
+notes = "One CSV (877 MB zipped, about 3 GB unzipped) with `file_name` and `extracted_text` per page. PDFs were rendered to images and OCR'd with Apple's Vision framework via `ocrmac`. Includes the three Data Set 12 files the DOJ added in March 2026. Issue [#35](https://github.com/yung-megafone/Epstein-Files/issues/35) has a short polars example for searching it."
+
+[[resources]]
+category = "ocr"
+name = "Page-level OCR of Data Sets 1–8 (Hugging Face, early release)"
+url = "https://huggingface.co/datasets/ishumilin/epstein-files-ocr-datasets-1-8-early-release"
+credit = "ishumilin"
+issue = 23
+checked = 2026-12-04
+notes = "Page-level OCR dataset in Hugging Face format. Marked work in progress by its author."
+
+# --------------------------------------------------------------------------- tools
+
+[[resources]]
+category = "tools"
+name = "epstein-chat"
+url = "https://github.com/ishumilin/epstein-chat"
+credit = "ishumilin"
+issue = 23
+checked = 2026-12-04
+notes = "Open-source tool that ingests the OCR dataset above and gives you a chat interface for querying it. Work in progress. Like any LLM tool it can misstate what a document says, so check answers against the source pages."
+
+# --------------------------------------------------------------------------- community
+
+[[resources]]
+category = "community"
+name = "Epstein Forums"
+url = "https://epsteinforums.org/"
+credit = "LookAtThemStars"
+issue = 12
+checked = 2026-12-04
+notes = "Forum for research and document consolidation. Members transcribe material by hand: [audio and video transcriptions](https://epsteinforums.org/viewforum.php?f=29) (almost 150 as of May 2026) and [text and handwriting transcriptions](https://epsteinforums.org/viewforum.php?f=38) (almost 70)."
+
+# --------------------------------------------------------------------------- archives
+
+[[resources]]
+category = "archives"
+name = "Distributed Denial of Secrets: Epstein files"
+url = "https://data.ddosecrets.org/Epstein%20files/"
+credit = "Distributed Denial of Secrets"
+issue = 32
+checked = 2026-12-04
+notes = "Large HTTP archive with periodic torrents of the whole collection. Besides Data Sets 1–12 (listed as a mirror on each data set page), it holds court files, congressional letters, reports, transcripts and videos, and releases from the FBI, Bureau of Prisons, SEC and CBP, Florida FOIA releases, and the DOJ's EFTA review protocol."

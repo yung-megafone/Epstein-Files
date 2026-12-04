@@ -1,0 +1,62 @@
+name: EFTA II bill status
+on:
+  schedule:
+    - cron: "41 */6 * * *"   # every 6 hours
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: auto-commit
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
+    steps:
+      - name: Check for API key
+        id: key
+        run: |
+          if [ -z "$CONGRESS_API_KEY" ]; then
+            echo "::notice::CONGRESS_API_KEY secret is not set; skipping. Get a free key at https://api.congress.gov/sign-up/"
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.key.outputs.ok == 'true'
+      - uses: actions/setup-python@v5
+        if: steps.key.outputs.ok == 'true'
+        with: { python-version: "3.12" }
+      - name: Fetch official actions from Congress.gov
+        if: steps.key.outputs.ok == 'true'
+        env:
+          MILESTONES_OUT: ${{ runner.temp }}/milestones.md
+        run: python3 scripts/refresh_bill.py
+      - name: Commit if changed
+        if: steps.key.outputs.ok == 'true'
+        run: |
+          git add data/legislation
+          if git diff --cached --quiet; then echo "No new actions."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update H.R. 185 action history ($(date -u +%F))"
+          git pull --rebase --quiet && git push
+      - name: Open an issue for possible milestones
+        if: steps.key.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -s "$RUNNER_TEMP/milestones.md" ]; then echo "No possible milestones."; exit 0; fi
+          {
+            echo "The Congress.gov feed for H.R. 185 (Epstein Files Transparency Act II) reported new actions that may be milestones:"
+            echo
+            cat "$RUNNER_TEMP/milestones.md"
+            echo
+            echo "Confirm each against an official record (congress.gov, clerk.house.gov, govinfo.gov), then update \`data/legislation/efta-ii.toml\` (stage, presented_on / enacted_on / public_law, and a new [[events]] entry with its source) and run \`python3 scripts/build.py\`."
+            echo
+            echo "Enactment is not a file release: leave \`public_release_date\` unset until the DOJ publishes."
+          } > "$RUNNER_TEMP/body.md"
+          gh issue create --title "EFTA II: possible milestone for H.R. 185" --body-file "$RUNNER_TEMP/body.md"

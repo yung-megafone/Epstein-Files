@@ -1,0 +1,60 @@
+id = 8
+title = "Data Set 8"
+size = "10.67 GB"
+status = "available"
+notes = "Updated torrent contains fewer redactions than the later DOJ re-upload."
+references = [ { label = "Less-redacted torrent discussion (#11)", url = "https://github.com/yung-megafone/Epstein-Files/issues/11#issuecomment-3902460186" } ]
+
+[[sources]]
+kind = "torrent"
+name = "Community torrent (VOL00008)"
+recommended = true
+magnet = "magnet:?xt=urn:btih:8dacaa3a16be77a51db1cc21fe3b0ffaca0ab116&dn=VOL00008&xl=11465535175"
+sha256 = "558010b96b7980ed529a2ad4ea224123a59446927e4441d23a2e8e5c2361ee07"
+
+[[sources]]
+kind = "archive-org"
+name = "Internet Archive"
+url = "https://archive.org/details/data-set-8"
+sha256 = "8cb7345bf7a0b32f183658ac170fb0b6527895c95f0233d7b99d544579567294"
+
+[[sources]]
+kind = "mirror"
+name = "GeekenDev's original DOJ mirror"
+credit = "GeekenDev"
+state = "deprecated"
+url = "https://doj-files.geeken.dev/doj_zips/original_archives/DataSet%208.zip"
+sha256 = "558010B96B7980ED529A2AD4EA224123A59446927E4441D23A2E8E5C2361EE07"
+notes = "Offline since at least 2026-12-04: the `geeken.dev` domain no longer resolves (NXDOMAIN). The SHA256 is kept because it still verifies copies from other sources."
+
+[[sources]]
+kind = "doj"
+name = "Official DOJ zip"
+state = "deprecated"
+url = "https://www.justice.gov/epstein/files/DataSet%208.zip"
+
+[[sources]]
+kind = "viewer"
+name = "DOJ individual file viewer"
+url = "https://www.justice.gov/epstein"
+notes = "The DOJ still serves files one at a time under `https://www.justice.gov/epstein/files/DataSet%208/<EFTA number>.<ext>`. Whether that corpus is complete has not been verified."
+
+[[sources]]
+kind = "torrent"
+name = "Torrent file kept in this repo"
+torrent_file = "Torrent Files/DataSet 8.torrent"
+notes = "Different infohash from the community magnet above but the same total size; likely the same files packaged differently. Not yet cross-checked."
+
+[[sources]]
+kind = "mirror"
+name = "DDoSecrets mirror (DOJ original copy)"
+credit = "Distributed Denial of Secrets"
+url = "https://data.ddosecrets.org/Epstein%20files/Jeffrey%20Epstein/Epstein%20Files%20Transparency%20Act%20%28H.R.4405%29/DataSet%208%20%28DOJ%20original%20copy%29.zip"
+notes = "10,668,433,078 bytes. The zip as first released by the DOJ. Not yet hash-verified against the other sources listed here. Please report the SHA256 if you download it."
+
+[[sources]]
+kind = "mirror"
+name = "DDoSecrets mirror (DOJ replacement copy)"
+credit = "Distributed Denial of Secrets"
+url = "https://data.ddosecrets.org/Epstein%20files/Jeffrey%20Epstein/Epstein%20Files%20Transparency%20Act%20%28H.R.4405%29/DataSet%208%20%28DOJ%20replacement%20copy%29.zip"
+notes = "10,688,448,962 bytes. The DOJ's later re-release of Data Set 8, which may be more heavily redacted. Not yet hash-verified against the other sources listed here. Please report the SHA256 if you download it."
