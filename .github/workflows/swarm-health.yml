@@ -19,6 +19,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}  # latest tip, even on re-runs
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - name: Scrape public trackers
