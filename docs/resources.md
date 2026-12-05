@@ -42,7 +42,7 @@ by voycey ([certant.ai](https://certant.ai)) · [#26](https://github.com/yung-me
 magnet:?xt=urn:btih:5b5a7f6290b5e0f7a57d08d9fd16966d4a704a79&dn=epstein-files-ocr-DS1-12.tar.gz
 ```
 
-**Swarm:** 2 seeders · 0 leechers (low; tracker counts as of 2026-12-04, a lower bound)
+**Swarm:** 3 seeders · 0 leechers (low; tracker counts as of 2026-12-05, a lower bound)
 
 High-accuracy OCR of every file, built to handle poor-quality scans and handwriting. The author reported in February 2026 that some files failed processing and would be reprocessed, so expect gaps. Please seed.
 
@@ -56,7 +56,7 @@ by PeopleCallHimThomas · [#35](https://github.com/yung-megafone/Epstein-Files/i
 magnet:?xt=urn:btih:111a3fb636fefb123bddc9ce64f9a363ebfa88e2&dn=epstein_files_ocr.csv.zip&xl=876636594&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce
 ```
 
-**Swarm:** 1 seeder · 0 leechers (low; tracker counts as of 2026-12-04, a lower bound)
+**Swarm:** 1 seeder · 0 leechers (low; tracker counts as of 2026-12-05, a lower bound)
 
 One CSV (877 MB zipped, about 3 GB unzipped) with `file_name` and `extracted_text` per page. PDFs were rendered to images and OCR'd with Apple's Vision framework via `ocrmac`. Includes the three Data Set 12 files the DOJ added in March 2026. Issue [#35](https://github.com/yung-megafone/Epstein-Files/issues/35) has a short polars example for searching it.
 

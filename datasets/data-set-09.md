@@ -37,7 +37,7 @@ magnet:?xt=urn:btih:50fc8133084864e15440b53dfa89cd43cda6c934&xt=urn:btmh:1220482
 
 **SHA256:** `eb3c112a62d326e302bcfc6224cc1d31a5fff6c5f3bdf9f4ec32089511191922`
 
-**Swarm:** 28 seeders · 2 leechers (healthy; tracker counts as of 2026-12-04, a lower bound)
+**Swarm:** 27 seeders · 9 leechers (healthy; tracker counts as of 2026-12-05, a lower bound)
 
 <details>
 <summary>Contributor notes</summary>
@@ -138,7 +138,7 @@ magnet:?xt=urn:btih:9c1f0a021459938e2446310beea5e43a17509a19&xt=urn:btmh:122076e
 
 **SHA256:** `1472d41d66b069423ed804ceee3d47bc6d307be0daa05d0efe5a38df2d4469e5`
 
-**Swarm:** 23 seeders · 0 leechers (healthy; tracker counts as of 2026-12-04, a lower bound)
+**Swarm:** 21 seeders · 1 leecher (healthy; tracker counts as of 2026-12-05, a lower bound)
 
 <a id="u-fuckthissite3-s-data-set-9"></a>
 ### u/FuckThisSite3's Data Set 9
@@ -153,7 +153,7 @@ magnet:?xt=urn:btih:5b50564ee995a54009fec387c97f9465eb18ba00&dn=dataset-9_by_fuc
 
 **SHA256:** `5adc043bcf94304024d718e57267c1aa009d782835f6adbe6ad7fdbb763f15c5`
 
-**Swarm:** 7 seeders · 0 leechers (healthy; tracker counts as of 2026-12-04, a lower bound)
+**Swarm:** 9 seeders · 0 leechers (healthy; tracker counts as of 2026-12-05, a lower bound)
 
 ~2,308 NATIVES, ~252,169 PDFs.
 
@@ -170,7 +170,7 @@ Torrent · *Historical* · 94.58 GB · credit: yung-megafone
 magnet:?xt=urn:btih:286060d26392042a5e2b5354d09ec7c7c5cee7dc&dn=dataset-09%20%28Incomplete%29&xl=101565025420&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 ```
 
-**Swarm:** 8 seeders · 0 leechers (healthy; tracker counts as of 2026-12-04, a lower bound)
+**Swarm:** 10 seeders · 0 leechers (healthy; tracker counts as of 2026-12-05, a lower bound)
 
 531,282 PDFs (flattened), no NATIVEs; includes VOL00009.DAT and VOL00009.OPT. Checksums: [checksums-incomplete.zip](../notes/DS09/checksums-incomplete.zip).
 
@@ -183,7 +183,7 @@ Torrent · *Historical* · 93.1 GB
 
 **Infohash (from torrent file):** `acb9cb1741502c7dc09460e4fb7b44eac8022906`
 
-**Swarm:** 127 seeders · 21 leechers (healthy; tracker counts as of 2026-12-04, a lower bound)
+**Swarm:** 136 seeders · 20 leechers (healthy; tracker counts as of 2026-12-05, a lower bound)
 
 Not documented anywhere else in the repo. Origin unknown.
 

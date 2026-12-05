@@ -33,7 +33,7 @@ magnet:?xt=urn:btih:59975667f8bdd5baf9945b0e2db8a57d52d32957&xt=urn:btmh:12200ab
 
 **SHA256:** `9714273b9e325f0a1f406063c795db32f5da2095b75e602d4c4fbaba5de3ed80`
 
-**Swarm:** 257 seeders · 35 leechers (healthy; tracker counts as of 2026-12-04, a lower bound)
+**Swarm:** 270 seeders · 30 leechers (healthy; tracker counts as of 2026-12-05, a lower bound)
 
 <a id="doj-individual-file-viewer"></a>
 ### DOJ individual file viewer
