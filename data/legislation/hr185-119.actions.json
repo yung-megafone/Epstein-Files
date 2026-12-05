@@ -1,0 +1,231 @@
+{
+  "actions": [
+    {
+      "actionDate": "2025-01-03",
+      "text": "Referred to the Committee on Ways and Means, and in addition to the Committees on Agriculture, Armed Services, Veterans' Affairs, Oversight and Government Reform, Intelligence (Permanent Select), Foreign Affairs, Education and Workforce, Small Business, the Judiciary, Natural Resources, House Administration, Energy and Commerce, Homeland Security, Science, Space, and Technology, Appropriations, Rules, Ethics, Transportation and Infrastructure, the Budget, and Financial Services , for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "type": "IntroReferral",
+      "actionCode": "H11100",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2025-01-03",
+      "text": "Introduced in House",
+      "type": "IntroReferral",
+      "actionCode": "Intro-H",
+      "sourceSystem": {
+        "code": 9,
+        "name": "Library of Congress"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2025-01-03",
+      "text": "Introduced in House",
+      "type": "IntroReferral",
+      "actionCode": "1000",
+      "sourceSystem": {
+        "code": 9,
+        "name": "Library of Congress"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2025-03-12",
+      "text": "Referred to the Subcommittee on Economic Opportunity.",
+      "type": "Committee",
+      "actionCode": "H11000",
+      "sourceSystem": {
+        "code": 1,
+        "name": "House committee actions"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2025-03-14",
+      "text": "Referred to the Subcommittee on Livestock, Dairy, and Poultry.",
+      "type": "Committee",
+      "actionCode": "H11000",
+      "sourceSystem": {
+        "code": 1,
+        "name": "House committee actions"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2026-12-01",
+      "text": "Received in the Senate, read twice.",
+      "type": "IntroReferral",
+      "sourceSystem": {
+        "name": "Senate"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2026-12-01",
+      "actionTime": "16:39:03",
+      "text": "Mr. Massie moved to suspend the rules and pass the bill, as amended.",
+      "type": "Floor",
+      "actionCode": "H30300",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2026-12-01",
+      "actionTime": "16:39:06",
+      "text": "Considered under suspension of the rules. (consideration: CR H6451-6457)",
+      "type": "Floor",
+      "actionCode": "H30000",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2026-12-01",
+      "actionTime": "16:39:07",
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 185.",
+      "type": "Floor",
+      "actionCode": "H8D000",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2026-12-01",
+      "actionTime": "17:24:40",
+      "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
+      "type": "Floor",
+      "actionCode": "H37220",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2026-12-01",
+      "actionTime": "17:53:43",
+      "text": "Considered as unfinished business. (consideration: CR H6458-6459)",
+      "type": "Floor",
+      "actionCode": "H30000",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2026-12-01",
+      "actionTime": "18:01:04",
+      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333). (text: CR H6451-6452)",
+      "type": "Floor",
+      "actionCode": "H37300",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2026-12-01",
+      "actionTime": "18:01:04",
+      "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333). (text: CR H6451-6452)",
+      "type": "Floor",
+      "actionCode": "8000",
+      "sourceSystem": {
+        "code": 9,
+        "name": "Library of Congress"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2026-12-01",
+      "actionTime": "18:01:05",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "Floor",
+      "actionCode": "H38310",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2026-12-01",
+      "actionTime": "18:01:09",
+      "text": "The title of the measure was amended. Agreed to without objection.",
+      "type": "Floor",
+      "actionCode": "H38800",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2026-12-02",
+      "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5902-5904)",
+      "type": "Floor",
+      "sourceSystem": {
+        "name": "Senate"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2026-12-02",
+      "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+      "type": "Floor",
+      "actionCode": "17000",
+      "sourceSystem": {
+        "code": 9,
+        "name": "Library of Congress"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2026-12-03",
+      "text": "Message on Senate action sent to the House.",
+      "type": "Floor",
+      "sourceSystem": {
+        "name": "Senate"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2026-12-04",
+      "text": "Presented to President.",
+      "type": "Floor",
+      "actionCode": "E20000",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2026-12-04",
+      "text": "Presented to President.",
+      "type": "President",
+      "actionCode": "28000",
+      "sourceSystem": {
+        "code": 9,
+        "name": "Library of Congress"
+      },
+      "firstSeen": "2026-12-05T11:15:38+00:00"
+    }
+  ],
+  "bill": "119/hr/185",
+  "source": "https://api.congress.gov/v3/bill/119/hr/185/actions?format=json",
+  "retrieved_at": "2026-12-05T11:15:38+00:00",
+  "fetched_count": 40
+}
