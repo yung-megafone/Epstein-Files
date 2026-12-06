@@ -17,7 +17,7 @@ A community index of every known download source for the **Epstein Files** data 
 ## Data sets
 
 > [!NOTE]
-> **No EFTA II corpus exists as of December 4, 2026.** The *Epstein Files Transparency Act II* (H.R. 185) passed Congress on December 2 but is not yet law, and it sets no public release date. No files have been released under it. Everything below is from the original release. Status and tracking plan: [docs/efta-ii.md](docs/efta-ii.md).
+> **No EFTA II corpus exists as of December 6, 2026.** The *Epstein Files Transparency Act II* (H.R. 185) passed Congress on December 2 and was presented to the President on December 4. Enactment is not confirmed, and the bill sets no public release date. No files have been released under it. Everything below is from the original release. Status and tracking plan: [docs/efta-ii.md](docs/efta-ii.md).
 
 Torrents are recommended: they resume cleanly, avoid throttling, and keep the files alive. Open a data set for every source, full magnet links, hashes and notes.
 

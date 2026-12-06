@@ -2,22 +2,22 @@
 
 [← Back to the index](../README.md)
 
-## Current status (as of December 4, 2026)
+## Current status (as of December 6, 2026)
 
 **There is no EFTA II corpus.** No files have been released under a second act, and this repository has nothing to index for one.
 
-The bill, **H.R. 185**, passed the House on December 1 and the Senate on December 2, 2026. As of December 4 it has not been signed, vetoed or confirmed as presented to the President. Even if it becomes law, it creates enforcement rights over the original act and **sets no date for any public release**. Until the DOJ actually publishes new or less-redacted material, everything indexed here comes from the original release: [Data Sets 1–12](../README.md#data-sets).
+The bill, **H.R. 185**, passed the House on December 1 and the Senate on December 2, 2026. It was presented to the President on December 4. As of December 6, no signature, veto or enactment is confirmed. Even if it becomes law, it creates enforcement rights over the original act and **sets no date for any public release**. Until the DOJ actually publishes new or less-redacted material, everything indexed here comes from the original release: [Data Sets 1–12](../README.md#data-sets).
 
 Anything circulating now that claims to be "EFTA II files" is unverified. Please don't submit it as such. If you have it, [open a source issue](https://github.com/yung-megafone/Epstein-Files/issues/new?template=new-source.yml) with full provenance and it will be checked like any other submission.
 
 ## Bill status
 
 <!-- BEGIN:bill-status -->
-*Generated from [`data/legislation/efta-ii.toml`](../data/legislation/efta-ii.toml). Checked 2026-12-04.*
+*Generated from [`data/legislation/efta-ii.toml`](../data/legislation/efta-ii.toml). Checked 2026-12-06.*
 
 | Bill | Stage | Presented | Enacted | Public law | Public release |
 |---|---|---|---|---|---|
-| H.R. 185 (119th Congress) | **Passed both chambers, not yet law** | — | — | — | none |
+| H.R. 185 (119th Congress) | **Presented to the President** | 2026-12-04 | — | — | none |
 
 Amends the original act (Public Law 119-38) to add court enforcement. Victims and state attorneys general could sue over unlawful withholding or redaction. A Member of Congress could sue if the DOJ does not give them unredacted access within 7 calendar days of a written request, or does not remedy or justify an alleged violation within 30 calendar days of written notice. The bill also bars common-law privileges as grounds for withholding. **It sets no date for any public release of files.**
 
@@ -26,6 +26,7 @@ Amends the original act (Public Law 119-38) to add court enforcement. Victims an
 | 2026-12-01 | **Passed House.** On motion to suspend the rules and pass, as amended: passed 419–4 (10 not voting), Roll Call 333. | [official record](https://clerk.house.gov/Votes/2026333) |
 | 2026-12-02 | **Passed Senate.** Passed by unanimous consent, without amendment: "The bill (H.R. 185) was ordered to a third reading, was read the third time, and passed." Congressional Record S5902. | [official record](https://www.govinfo.gov/content/pkg/CREC-2026-12-02/pdf/CREC-2026-12-02-pt1-PgS5902-2.pdf) |
 | 2026-12-03 | **Senate message received in House.** 10:16 AM: "The House received a message from the Senate. The Senate passed S. 1433, S. 1552, S. 2357, S. 5463, and H.R. 185." | [official record](https://clerk.house.gov/Home/ViewFloorActions) |
+| 2026-12-04 | **Presented to President.** H.R. 185 was presented to the President. | [official record](https://www.congress.gov/bill/119th-congress/house-bill/185/all-actions) |
 
 Related records:
 

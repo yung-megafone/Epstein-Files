@@ -12,15 +12,15 @@
 # - Events are append-only. scripts/refresh_bill.py stores raw Congress.gov actions in
 #   hr185-119.actions.json; promote a milestone into this file by hand once it is confirmed.
 
-as_of = 2026-12-04
+as_of = 2026-12-06
 congress = 119
 type = "hr"
 number = 185
 short_title = "Epstein Files Transparency Act II"
 official_title = "To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes."
 introduced_title = "Responsible Legislating Act"
-stage = "passed_both_chambers"   # introduced | passed_house | passed_senate | passed_both_chambers | presented | vetoed | enacted | failed
-# presented_on =
+stage = "presented"   # introduced | passed_house | passed_senate | passed_both_chambers | presented | vetoed | enacted | failed
+presented_on = 2026-12-04
 # enacted_on =
 # public_law =
 # public_release_date =          # set only from DOJ evidence; enactment alone does not set it
@@ -45,6 +45,12 @@ date = 2026-12-03
 event = "Senate message received in House"
 text = "10:16 AM: \"The House received a message from the Senate. The Senate passed S. 1433, S. 1552, S. 2357, S. 5463, and H.R. 185.\""
 source = "https://clerk.house.gov/Home/ViewFloorActions"
+
+[[events]]
+date = 2026-12-04
+event = "Presented to President"
+text = "H.R. 185 was presented to the President."
+source = "https://www.congress.gov/bill/119th-congress/house-bill/185/all-actions"
 
 [[related]]
 label = "H.R. 185 as passed by the House (text)"
