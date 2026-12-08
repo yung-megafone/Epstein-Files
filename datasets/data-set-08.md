@@ -34,7 +34,7 @@ magnet:?xt=urn:btih:8dacaa3a16be77a51db1cc21fe3b0ffaca0ab116&dn=VOL00008&xl=1146
 
 **SHA256:** `558010b96b7980ed529a2ad4ea224123a59446927e4441d23a2e8e5c2361ee07`
 
-**Swarm:** 9 seeders · 0 leechers (healthy; tracker counts as of 2026-12-05, a lower bound)
+**Swarm:** 9 seeders · 0 leechers (healthy; tracker counts as of 2026-12-08, a lower bound)
 
 <a id="internet-archive"></a>
 ### Internet Archive
@@ -63,7 +63,7 @@ Torrent
 
 **Infohash (from torrent file):** `c3a522d6810ee717a2c7e2ef705163e297d34b72`
 
-**Swarm:** 197 seeders · 23 leechers (healthy; tracker counts as of 2026-12-05, a lower bound)
+**Swarm:** 192 seeders · 24 leechers (healthy; tracker counts as of 2026-12-08, a lower bound)
 
 Different infohash from the community magnet above but the same total size; likely the same files packaged differently. Not yet cross-checked.
 
