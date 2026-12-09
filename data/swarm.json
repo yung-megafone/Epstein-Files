@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-08",
-  "checked_at": "2026-12-08T18:13:16+00:00",
+  "checked": "2026-12-09",
+  "checked_at": "2026-12-09T20:47:01+00:00",
   "method": "UDP tracker scrape (BEP 15); highest count reported by any one tracker. DHT-only peers are not counted.",
   "trackers": [
     "udp://tracker.opentrackr.org:1337",
@@ -14,13 +14,13 @@
     "05e7b8aefd91cefcbe28a8788d3ad4a0db47d5e2": {
       "seeders": 189,
       "leechers": 20,
-      "completed": 23,
+      "completed": 22,
       "trackers": 6,
       "health": "healthy",
       "label": "Data Set 6: Torrent file kept in this repo"
     },
     "101b10571e0b2edc2496f72a831c865ec6a3c070": {
-      "seeders": 9,
+      "seeders": 8,
       "leechers": 0,
       "completed": 5,
       "trackers": 6,
@@ -29,7 +29,7 @@
     },
     "10d451428ac43a98f2eff06ce256231b8eba7bed": {
       "seeders": 10,
-      "leechers": 9,
+      "leechers": 2,
       "completed": 6,
       "trackers": 6,
       "health": "healthy",
@@ -44,15 +44,15 @@
       "label": "Resource: ocrmac text of all data sets (CSV)"
     },
     "1deb0669aca054c313493d5f3bf48eed89907470": {
-      "seeders": 189,
-      "leechers": 19,
-      "completed": 20,
+      "seeders": 193,
+      "leechers": 20,
+      "completed": 17,
       "trackers": 6,
       "health": "healthy",
       "label": "Data Set 5: Torrent file kept in this repo"
     },
     "27704fe736090510aa9f314f5854691d905d1ff3": {
-      "seeders": 185,
+      "seeders": 189,
       "leechers": 18,
       "completed": 22,
       "trackers": 6,
@@ -76,47 +76,47 @@
       "label": "Data Set 12: Community torrent (VOL00012)"
     },
     "3f5923fefc496e394fc1fd553f9d3a1c4242789c": {
-      "seeders": 9,
-      "leechers": 2,
+      "seeders": 8,
+      "leechers": 0,
       "completed": 7,
       "trackers": 6,
       "health": "healthy",
       "label": "Data Set 3: Community torrent (VOL00003)"
     },
     "4be48044be0e10f719d0de341b7a47ea3e8c3c1a": {
-      "seeders": 189,
-      "leechers": 21,
-      "completed": 50,
+      "seeders": 195,
+      "leechers": 20,
+      "completed": 51,
       "trackers": 6,
       "health": "healthy",
       "label": "Data Set 4: Torrent file kept in this repo"
     },
     "4e2fd3707919bebc3177e85498d67cb7474bfd96": {
       "seeders": 173,
-      "leechers": 25,
-      "completed": 63,
+      "leechers": 20,
+      "completed": 64,
       "trackers": 6,
       "health": "healthy",
       "label": "Data Set 1: Torrent file kept in this repo"
     },
     "50fc8133084864e15440b53dfa89cd43cda6c934": {
-      "seeders": 31,
-      "leechers": 3,
-      "completed": 878,
+      "seeders": 33,
+      "leechers": 4,
+      "completed": 881,
       "trackers": 6,
       "health": "healthy",
       "label": "Data Set 9: @jeefiles' reconstructed Data Set 9"
     },
     "59975667f8bdd5baf9945b0e2db8a57d52d32957": {
-      "seeders": 259,
-      "leechers": 29,
-      "completed": 787,
+      "seeders": 261,
+      "leechers": 26,
+      "completed": 789,
       "trackers": 6,
       "health": "healthy",
       "label": "Data Set 11: Community torrent"
     },
     "5b50564ee995a54009fec387c97f9465eb18ba00": {
-      "seeders": 6,
+      "seeders": 7,
       "leechers": 0,
       "completed": 1,
       "trackers": 6,
@@ -132,8 +132,8 @@
       "label": "Resource: GLM-OCR text of Data Sets 1–12"
     },
     "6d1792e4d04d814bbbf0ed06e70ee72b92b5544f": {
-      "seeders": 10,
-      "leechers": 1,
+      "seeders": 9,
+      "leechers": 0,
       "completed": 5,
       "trackers": 6,
       "health": "healthy",
@@ -148,15 +148,15 @@
       "label": "Data Set 4: Community torrent (VOL00004)"
     },
     "8dacaa3a16be77a51db1cc21fe3b0ffaca0ab116": {
-      "seeders": 9,
+      "seeders": 8,
       "leechers": 0,
-      "completed": 7,
+      "completed": 6,
       "trackers": 6,
       "health": "healthy",
       "label": "Data Set 8: Community torrent (VOL00008)"
     },
     "9c1f0a021459938e2446310beea5e43a17509a19": {
-      "seeders": 17,
+      "seeders": 21,
       "leechers": 0,
       "completed": 2,
       "trackers": 6,
@@ -165,23 +165,23 @@
     },
     "9e3dd82b77f2c7264b0ef13f87f31a5c3c291046": {
       "seeders": 7,
-      "leechers": 0,
+      "leechers": 2,
       "completed": 4,
       "trackers": 6,
       "health": "healthy",
       "label": "Data Set 5: Community torrent (VOL00005)"
     },
     "acb9cb1741502c7dc09460e4fb7b44eac8022906": {
-      "seeders": 135,
-      "leechers": 19,
-      "completed": 68,
+      "seeders": 131,
+      "leechers": 22,
+      "completed": 69,
       "trackers": 6,
       "health": "healthy",
       "label": "Data Set 9: DataSet_9.tar.xz (torrent file in this repo)"
     },
     "bcd8ec2e697b446661921a729b8c92b689df0360": {
-      "seeders": 191,
-      "leechers": 18,
+      "seeders": 193,
+      "leechers": 23,
       "completed": 22,
       "trackers": 6,
       "health": "healthy",
@@ -189,14 +189,14 @@
     },
     "c3a522d6810ee717a2c7e2ef705163e297d34b72": {
       "seeders": 192,
-      "leechers": 24,
+      "leechers": 25,
       "completed": 46,
       "trackers": 6,
       "health": "healthy",
       "label": "Data Set 8: Torrent file kept in this repo"
     },
     "d3ec6b3ea50ddbcf8b6f404f419adc584964418a": {
-      "seeders": 188,
+      "seeders": 194,
       "leechers": 18,
       "completed": 26,
       "trackers": 6,
@@ -204,15 +204,15 @@
       "label": "Data Set 2: Torrent file kept in this repo"
     },
     "d509cc4ca1a415a9ba3b6cb920f67c44aed7fe1f": {
-      "seeders": 41,
-      "leechers": 17,
+      "seeders": 52,
+      "leechers": 4,
       "completed": 14,
       "trackers": 6,
       "health": "healthy",
       "label": "Data Set 10: Community torrent"
     },
     "dd6b5cac7991d34625e4eea1fb2c295c6fbd3adc": {
-      "seeders": 9,
+      "seeders": 8,
       "leechers": 0,
       "completed": 4,
       "trackers": 6,
@@ -220,16 +220,16 @@
       "label": "Data Set 2: Community torrent (VOL00002)"
     },
     "e83a9200d09890e645d9399006cfb53361ac651c": {
-      "seeders": 4,
-      "leechers": 0,
+      "seeders": 5,
+      "leechers": 1,
       "completed": 3,
       "trackers": 6,
-      "health": "low",
+      "health": "healthy",
       "label": "combined-all-epstein-files: combined-all-epstein-files"
     },
     "f5cbe5026b1f86617c520d0a9cd610d6254cbe85": {
-      "seeders": 11,
-      "leechers": 1,
+      "seeders": 12,
+      "leechers": 2,
       "completed": 4,
       "trackers": 6,
       "health": "healthy",

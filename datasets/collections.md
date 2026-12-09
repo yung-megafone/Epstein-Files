@@ -26,7 +26,7 @@ magnet:?xt=urn:btih:f5cbe5026b1f86617c520d0a9cd610d6254cbe85&dn=epstein-files-st
 
 **SHA256:** `29acc987cd7fadfbbf94444ed165750b84d82c85af3703bab74308ea9e91e910`
 
-**Swarm:** 11 seeders · 1 leecher (healthy; tracker counts as of 2026-12-08, a lower bound)
+**Swarm:** 12 seeders · 2 leechers (healthy; tracker counts as of 2026-12-09, a lower bound)
 
 ## combined-all-epstein-files
 
@@ -42,4 +42,4 @@ Torrent · *Historical*
 
 **Infohash (from torrent file):** `e83a9200d09890e645d9399006cfb53361ac651c`
 
-**Swarm:** 4 seeders · 0 leechers (low; tracker counts as of 2026-12-08, a lower bound)
+**Swarm:** 5 seeders · 1 leecher (healthy; tracker counts as of 2026-12-09, a lower bound)
