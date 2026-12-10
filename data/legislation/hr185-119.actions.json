@@ -226,6 +226,6 @@
   ],
   "bill": "119/hr/185",
   "source": "https://api.congress.gov/v3/bill/119/hr/185/actions?format=json",
-  "retrieved_at": "2026-12-09T11:58:47+00:00",
+  "retrieved_at": "2026-12-10T03:39:14+00:00",
   "fetched_count": 40
 }
