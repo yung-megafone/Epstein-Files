@@ -20,7 +20,9 @@ from __future__ import annotations
 
 import json
 import os
+import random
 import sys
+import time
 import tomllib
 import urllib.error
 import urllib.parse
@@ -35,14 +37,48 @@ MILESTONES = ("presented to president", "signed by president", "became public la
               "became law without signature", "vetoed", "veto message", "pocket veto",
               "passed over veto", "override")
 FIELDS = ("actionDate", "actionTime", "text", "type", "actionCode", "sourceSystem")
+TIMEOUT = 30                              # seconds per request
+RETRIES = 3                               # total attempts per request
+BACKOFF = 3                               # base seconds; grows 3, 6, 12 ... with jitter
+RETRY_STATUS = {429, 500, 502, 503, 504}  # transient; anything else (403, 404 ...) fails fast
+
+
+def _backoff(attempt: int) -> float:
+    """Exponential delay with jitter, growing with each attempt."""
+    return BACKOFF * (2 ** (attempt - 1)) + random.uniform(0, 1)
+
+
+def _retry_after(e: urllib.error.HTTPError) -> float | None:
+    v = e.headers.get("Retry-After") if e.headers else None
+    return float(v) if v and v.isdigit() else None
 
 
 def fetch(url: str, key: str) -> dict:
     sep = "&" if "?" in url else "?"
     req = urllib.request.Request(f"{url}{sep}api_key={urllib.parse.quote(key)}",
                                  headers={"Accept": "application/json", "User-Agent": "epstein-files-index"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    for attempt in range(1, RETRIES + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            # Only 429 / 5xx are transient. A 403 (bad key), 404, etc. is a real
+            # problem that retrying cannot fix, so surface it immediately.
+            if e.code not in RETRY_STATUS or attempt == RETRIES:
+                raise
+            delay = _retry_after(e) or _backoff(attempt)
+            print(f"::warning::Congress.gov returned HTTP {e.code}; "
+                  f"retrying in {delay:.0f}s ({attempt}/{RETRIES - 1})", file=sys.stderr)
+        except (urllib.error.URLError, TimeoutError) as e:
+            # Connection reset, DNS hiccup, or read timeout: transient.
+            if attempt == RETRIES:
+                raise
+            delay = _backoff(attempt)
+            reason = getattr(e, "reason", e)
+            print(f"::warning::Congress.gov request failed ({reason}); "
+                  f"retrying in {delay:.0f}s ({attempt}/{RETRIES - 1})", file=sys.stderr)
+        time.sleep(delay)
+    raise RuntimeError("unreachable")  # pragma: no cover
 
 
 def identity(a: dict) -> str:
