@@ -62,7 +62,7 @@ Torrent
 
 **Infohash (from torrent file):** `1deb0669aca054c313493d5f3bf48eed89907470`
 
-**Swarm:** 188 seeders · 21 leechers (healthy; tracker counts as of 2026-12-16, a lower bound)
+**Swarm:** 183 seeders · 21 leechers (healthy; tracker counts as of 2026-12-16, a lower bound)
 
 Different infohash from the community magnet above but the same total size; likely the same files packaged differently. Not yet cross-checked.
 

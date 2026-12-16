@@ -42,7 +42,7 @@ by voycey ([certant.ai](https://certant.ai)) · [#26](https://github.com/yung-me
 magnet:?xt=urn:btih:5b5a7f6290b5e0f7a57d08d9fd16966d4a704a79&dn=epstein-files-ocr-DS1-12.tar.gz
 ```
 
-**Swarm:** 2 seeders · 0 leechers (low; tracker counts as of 2026-12-16, a lower bound)
+**Swarm:** 1 seeder · 0 leechers (low; tracker counts as of 2026-12-16, a lower bound)
 
 High-accuracy OCR of every file, built to handle poor-quality scans and handwriting. The author reported in February 2026 that some files failed processing and would be reprocessed, so expect gaps. Please seed.
 
