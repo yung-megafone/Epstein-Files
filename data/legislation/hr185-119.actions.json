@@ -222,10 +222,34 @@
         "name": "Library of Congress"
       },
       "firstSeen": "2026-12-05T11:15:38+00:00"
+    },
+    {
+      "actionDate": "2026-12-16",
+      "actionTime": "23:38:42",
+      "text": "DEBATE - The Chair announced that the objections of the President to H.R. 185 would be spread at large upon the Journal and the veto message would be printed as a House Document (119-216).",
+      "type": "Floor",
+      "actionCode": "H8D000",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-17T13:45:34+00:00"
+    },
+    {
+      "actionDate": "2026-12-16",
+      "actionTime": "23:39:42",
+      "text": "POSTPONED CONSIDERATION OF VETO MESSAGE - The Chair announced that further consideration of the veto message and the bill, H.R. 185, is postponed until the legislative day of December 17, 2026; and that on that legislative day, the House shall proceed to the constitutional question of reconsideration and dispose of such question without intervening motion. Agreed to without objection.",
+      "type": "Floor",
+      "actionCode": "H8D000",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-17T13:45:34+00:00"
     }
   ],
   "bill": "119/hr/185",
   "source": "https://api.congress.gov/v3/bill/119/hr/185/actions?format=json",
-  "retrieved_at": "2026-12-17T06:36:10+00:00",
-  "fetched_count": 40
+  "retrieved_at": "2026-12-17T13:45:34+00:00",
+  "fetched_count": 42
 }
