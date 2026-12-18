@@ -327,6 +327,75 @@
     },
     {
       "actionDate": "2026-12-17",
+      "text": "Became Public Law No: 119-164.",
+      "type": "President",
+      "actionCode": "E40000",
+      "sourceSystem": {
+        "code": 9,
+        "name": "Library of Congress"
+      },
+      "firstSeen": "2026-12-18T22:25:54+00:00"
+    },
+    {
+      "actionDate": "2026-12-17",
+      "text": "Became Public Law No: 119-164.",
+      "type": "BecameLaw",
+      "actionCode": "36000",
+      "sourceSystem": {
+        "code": 9,
+        "name": "Library of Congress"
+      },
+      "firstSeen": "2026-12-18T22:25:54+00:00"
+    },
+    {
+      "actionDate": "2026-12-17",
+      "text": "Message on Senate action sent to the House.",
+      "type": "Floor",
+      "sourceSystem": {
+        "name": "Senate"
+      },
+      "firstSeen": "2026-12-18T22:25:54+00:00"
+    },
+    {
+      "actionDate": "2026-12-17",
+      "text": "Passed Senate over veto by Yea-Nay Vote. 98 - 1. Record Vote Number: 316.",
+      "type": "Veto",
+      "sourceSystem": {
+        "name": "Senate"
+      },
+      "firstSeen": "2026-12-18T22:25:54+00:00"
+    },
+    {
+      "actionDate": "2026-12-17",
+      "text": "Passed Senate over veto: Passed Senate over veto by Yea-Nay Vote. 98 - 1. Record Vote Number: 316.",
+      "type": "Veto",
+      "actionCode": "34000",
+      "sourceSystem": {
+        "code": 9,
+        "name": "Library of Congress"
+      },
+      "firstSeen": "2026-12-18T22:25:54+00:00"
+    },
+    {
+      "actionDate": "2026-12-17",
+      "text": "Veto Message considered in Senate.",
+      "type": "Veto",
+      "sourceSystem": {
+        "name": "Senate"
+      },
+      "firstSeen": "2026-12-18T22:25:54+00:00"
+    },
+    {
+      "actionDate": "2026-12-17",
+      "text": "Veto message received in Senate. Ordered held at the desk.",
+      "type": "Veto",
+      "sourceSystem": {
+        "name": "Senate"
+      },
+      "firstSeen": "2026-12-18T22:25:54+00:00"
+    },
+    {
+      "actionDate": "2026-12-17",
       "actionTime": "09:13:35",
       "text": "DEBATE - Pursuant to a previous order of the House of December 16, 2026, the unfinished business is the further consideration of the veto message of the President on H.R. 185. The House proceeded with one hour of debate on the objections of the President to the contrary notwithstanding.",
       "type": "Floor",
@@ -364,6 +433,6 @@
   ],
   "bill": "119/hr/185",
   "source": "https://api.congress.gov/v3/bill/119/hr/185/actions?format=json",
-  "retrieved_at": "2026-12-18T13:21:46+00:00",
-  "fetched_count": 51
+  "retrieved_at": "2026-12-18T22:25:54+00:00",
+  "fetched_count": 57
 }
