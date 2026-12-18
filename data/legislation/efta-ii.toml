@@ -12,20 +12,20 @@
 # - Events are append-only. scripts/refresh_bill.py stores raw Congress.gov actions in
 #   hr185-119.actions.json; promote a milestone into this file by hand once it is confirmed.
 
-as_of = 2026-12-06
+as_of = 2026-12-18
 congress = 119
 type = "hr"
 number = 185
 short_title = "Epstein Files Transparency Act II"
 official_title = "To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes."
 introduced_title = "Responsible Legislating Act"
-stage = "presented"   # introduced | passed_house | passed_senate | passed_both_chambers | presented | vetoed | enacted | failed
+stage = "veto_overridden"   # introduced | passed_house | passed_senate | passed_both_chambers | presented | vetoed | veto_overridden | enacted | failed
 presented_on = 2026-12-04
-# enacted_on =
-# public_law =
+enacted_on = 2026-12-17          # Senate override vote completed the override (Art. I, Sec. 7)
+# public_law =                   # not yet assigned; set it and stage = "enacted" once NARA/GovInfo publishes it
 # public_release_date =          # set only from DOJ evidence; enactment alone does not set it
 summary = """
-Amends the original act (Public Law 119-38) to add court enforcement. Victims and state attorneys general could sue over unlawful withholding or redaction. A Member of Congress could sue if the DOJ does not give them unredacted access within 7 calendar days of a written request, or does not remedy or justify an alleged violation within 30 calendar days of written notice. The bill also bars common-law privileges as grounds for withholding. **It sets no date for any public release of files.**
+Amends the original act (Public Law 119-38) to add court enforcement. Victims and state attorneys general can sue over unlawful withholding or redaction. A Member of Congress can sue if the DOJ does not give them unredacted access within 7 calendar days of a written request, or does not remedy or justify an alleged violation within 30 calendar days of written notice. The act also bars common-law privileges as grounds for withholding. **It sets no date for any public release of files.**
 """
 
 [[events]]
@@ -52,9 +52,31 @@ event = "Presented to President"
 text = "H.R. 185 was presented to the President."
 source = "https://www.congress.gov/bill/119th-congress/house-bill/185/all-actions"
 
+[[events]]
+date = 2026-12-16
+event = "Vetoed by President"
+text = "\"Vetoed by President.\" 11:38 PM, House floor: \"the veto message would be printed as a House Document (119-216)\"; further consideration postponed to December 17."
+source = "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr185.xml"
+
+[[events]]
+date = 2026-12-17
+event = "House overrides veto"
+text = "Passage, objections of the President to the contrary notwithstanding (2/3 required): passed 415–5 (12 not voting), Roll Call 379, 10:47 AM."
+source = "https://clerk.house.gov/Votes/2026379"
+
+[[events]]
+date = 2026-12-17
+event = "Senate overrides veto; becomes law"
+text = "On overriding the veto: 98–1 (1 not voting), Senate Vote 316, 1:15 PM. Result: \"Veto Overridden\". Public law number not yet assigned."
+source = "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.htm"
+
 [[related]]
 label = "H.R. 185 as passed by the House (text)"
 url = "https://www.govinfo.gov/content/pkg/BILLS-119hr185eh/html/BILLS-119hr185eh.htm"
+
+[[related]]
+label = "Veto message (White House, Dec 16, 2026)"
+url = "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/"
 
 [[related]]
 label = "H.R. 185 as introduced: unrelated \"Responsible Legislating Act\" (Jan 3, 2025)"

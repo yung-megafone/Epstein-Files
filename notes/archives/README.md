@@ -351,6 +351,7 @@ This divergence is intentional and documented.
 7. Provenance-first canonical corpus established
 8. 2026-12-04: *Epstein Files Transparency Act II* (H.R. 185, 119th Congress) has passed the House (Dec 1, 419–4) and the Senate (Dec 2, unanimous consent) but is not yet law. **No EFTA II corpus exists as of this date**, and Data Sets 1–12 remain the complete indexed release. Tracking plan: [docs/efta-ii.md](../../docs/efta-ii.md)
 9. 2026-12-06: [Congress.gov action history](https://www.congress.gov/bill/119th-congress/house-bill/185/all-actions) confirms H.R. 185 was presented to the President on Dec 4. The two raw API entries represent the same milestone; both are preserved. Enactment and any public release remain unconfirmed. Data Sets 1–12 remain the indexed release. Tracking: [docs/efta-ii.md](../../docs/efta-ii.md)
+10. 2026-12-17: H.R. 185 was vetoed on Dec 16 (House Document 119-216). Congress overrode the veto on Dec 17 (House 415–5, Roll Call 379; Senate 98–1, Vote 316), so the *Epstein Files Transparency Act II* is law, with its public law number not yet assigned. It sets no release date. **No EFTA II corpus exists as of 2026-12-18**, and Data Sets 1–12 remain the complete indexed release. Tracking: [docs/efta-ii.md](../../docs/efta-ii.md)
 
 ---
 
