@@ -2,7 +2,7 @@
 
 ![Release](https://img.shields.io/badge/Release-Jan%2030%2C%202026-black?style=for-the-badge)
 ![Type](https://img.shields.io/badge/Type-Archive%20Index%20%2F%20Mirror-lightgrey?style=for-the-badge)
-![Updated](https://img.shields.io/badge/Index%20updated-Dec%204%2C%202026-blue?style=for-the-badge)
+![Updated](https://img.shields.io/badge/Index%20updated-Dec%2018%2C%202026-blue?style=for-the-badge)
 
 A community index of every known download source for the **Epstein Files** data sets released by the U.S. Department of Justice. The data sets are preserved as released, except for documented recoveries. It covers official DOJ links, torrents, Internet Archive copies and independent mirrors, with hashes, so the files stay available and verifiable if official links break.
 
