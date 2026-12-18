@@ -259,6 +259,18 @@
     },
     {
       "actionDate": "2026-12-16",
+      "actionTime": "23:38:46",
+      "text": "The Chair announced that the objections of the President to H.R. 185 would be spread at large upon the Journal and the veto message would be printed as a House Document (119-216).",
+      "type": "Floor",
+      "actionCode": "H8D000",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-18T13:21:46+00:00"
+    },
+    {
+      "actionDate": "2026-12-16",
       "actionTime": "23:39:42",
       "text": "POSTPONED CONSIDERATION OF VETO MESSAGE - The Chair announced that further consideration of the veto message and the bill, H.R. 185, is postponed until the legislative day of December 17, 2026; and that on that legislative day, the House shall proceed to the constitutional question of reconsideration and dispose of such question without intervening motion. Agreed to without objection.",
       "type": "Floor",
@@ -268,10 +280,90 @@
         "name": "House floor actions"
       },
       "firstSeen": "2026-12-17T13:45:34+00:00"
+    },
+    {
+      "actionDate": "2026-12-17",
+      "text": "Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5 (Roll no. 379).",
+      "type": "Veto",
+      "actionCode": "H43410",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-18T13:21:46+00:00"
+    },
+    {
+      "actionDate": "2026-12-17",
+      "text": "Passed House over veto Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5 (Roll no. 379).",
+      "type": "Veto",
+      "actionCode": "32000",
+      "sourceSystem": {
+        "code": 9,
+        "name": "Library of Congress"
+      },
+      "firstSeen": "2026-12-18T13:21:46+00:00"
+    },
+    {
+      "actionDate": "2026-12-17",
+      "text": "Failed of passage in House over veto Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5 (Roll no. 379).",
+      "type": "Veto",
+      "actionCode": "33000",
+      "sourceSystem": {
+        "code": 9,
+        "name": "Library of Congress"
+      },
+      "firstSeen": "2026-12-18T13:21:46+00:00"
+    },
+    {
+      "actionDate": "2026-12-17",
+      "text": "The Chair laid before the House the veto message from the President.",
+      "type": "Veto",
+      "actionCode": "H40300",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-18T13:21:46+00:00"
+    },
+    {
+      "actionDate": "2026-12-17",
+      "actionTime": "09:13:35",
+      "text": "DEBATE - Pursuant to a previous order of the House of December 16, 2026, the unfinished business is the further consideration of the veto message of the President on H.R. 185. The House proceeded with one hour of debate on the objections of the President to the contrary notwithstanding.",
+      "type": "Floor",
+      "actionCode": "H8D000",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-18T13:21:46+00:00"
+    },
+    {
+      "actionDate": "2026-12-17",
+      "actionTime": "10:22:32",
+      "text": "The previous question was ordered without objection.",
+      "type": "Floor",
+      "actionCode": "H35000",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-18T13:21:46+00:00"
+    },
+    {
+      "actionDate": "2026-12-17",
+      "actionTime": "10:47:21",
+      "text": "The Chair directed the Clerk to notify the Senate of the action of the House.",
+      "type": "Floor",
+      "actionCode": "H8D000",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-18T13:21:46+00:00"
     }
   ],
   "bill": "119/hr/185",
   "source": "https://api.congress.gov/v3/bill/119/hr/185/actions?format=json",
-  "retrieved_at": "2026-12-18T05:54:04+00:00",
-  "fetched_count": 44
+  "retrieved_at": "2026-12-18T13:21:46+00:00",
+  "fetched_count": 51
 }
