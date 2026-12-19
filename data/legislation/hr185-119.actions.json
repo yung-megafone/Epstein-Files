@@ -150,6 +150,18 @@
     },
     {
       "actionDate": "2026-12-01",
+      "actionTime": "18:01:04",
+      "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333). (text: CR H6451-6452)",
+      "type": "Floor",
+      "actionCode": "8000",
+      "sourceSystem": {
+        "code": 9,
+        "name": "Library of Congress"
+      },
+      "firstSeen": "2026-12-19T12:45:28+00:00"
+    },
+    {
+      "actionDate": "2026-12-01",
       "actionTime": "18:01:05",
       "text": "Motion to reconsider laid on the table Agreed to without objection.",
       "type": "Floor",
@@ -433,6 +445,6 @@
   ],
   "bill": "119/hr/185",
   "source": "https://api.congress.gov/v3/bill/119/hr/185/actions?format=json",
-  "retrieved_at": "2026-12-19T05:43:09+00:00",
-  "fetched_count": 57
+  "retrieved_at": "2026-12-19T12:45:28+00:00",
+  "fetched_count": 58
 }
