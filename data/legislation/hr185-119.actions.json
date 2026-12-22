@@ -420,6 +420,18 @@
     },
     {
       "actionDate": "2026-12-17",
+      "actionTime": "09:13:35",
+      "text": "DEBATE - Pursuant to a previous order of the House of December 16, 2026, the unfinished business is the further consideration of the veto message of the President on H.R. 185. The House proceeded with one hour of debate on the objections of the President to the contrary notwithstanding. (consideration: CR H8032-8040)",
+      "type": "Floor",
+      "actionCode": "H8D000",
+      "sourceSystem": {
+        "code": 2,
+        "name": "House floor actions"
+      },
+      "firstSeen": "2026-12-22T00:59:35+00:00"
+    },
+    {
+      "actionDate": "2026-12-17",
       "actionTime": "10:22:32",
       "text": "The previous question was ordered without objection.",
       "type": "Floor",
@@ -445,6 +457,6 @@
   ],
   "bill": "119/hr/185",
   "source": "https://api.congress.gov/v3/bill/119/hr/185/actions?format=json",
-  "retrieved_at": "2026-12-21T16:12:48+00:00",
+  "retrieved_at": "2026-12-22T00:59:35+00:00",
   "fetched_count": 57
 }
