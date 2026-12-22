@@ -21,6 +21,7 @@ from __future__ import annotations
 import json
 import os
 import random
+import re
 import sys
 import time
 import tomllib
@@ -85,6 +86,25 @@ def identity(a: dict) -> str:
     return json.dumps({k: a.get(k) for k in FIELDS}, sort_keys=True)
 
 
+# Volatile citation suffixes Congress.gov appends to an action days after the fact,
+# e.g. " (consideration: CR H8032-8040)". Stripping them keeps a milestone's signature
+# stable so the same event, re-cited, is not mistaken for a brand-new milestone.
+_CITATION = re.compile(r"\s*\((?:consideration|text|cr|roll)\b[^)]*\)", re.IGNORECASE)
+
+
+def is_milestone(a: dict) -> bool:
+    return any(m in (a.get("text") or "").lower() for m in MILESTONES)
+
+
+def milestone_key(a: dict) -> str:
+    """Citation-insensitive signature for a milestone action: same date and same
+    text, ignoring an added CR citation and regardless of which source system
+    reported it (actionCode is empty or duplicated on exactly these entries, so it
+    is not usable as the key)."""
+    text = " ".join(_CITATION.sub("", (a.get("text") or "").lower()).split())
+    return f"{a.get('actionDate', '')}|{text}"
+
+
 def main() -> int:
     key = os.environ.get("CONGRESS_API_KEY")
     if not key:
@@ -110,6 +130,13 @@ def main() -> int:
 
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     store = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {"actions": []}
+    # Milestones we have already surfaced as an issue, keyed so a re-cited action is
+    # not raised a second time. Seed from history on the first run after this field
+    # was added, so milestones reported before the upgrade are not re-raised either.
+    if "milestones_reported" not in store:
+        store["milestones_reported"] = sorted(milestone_key(a) for a in store["actions"] if is_milestone(a))
+    reported = set(store["milestones_reported"])
+
     seen = {identity(a) for a in store["actions"]}
     new = []
     for a in fetched:
@@ -120,6 +147,16 @@ def main() -> int:
             store["actions"].append(rec)
             new.append(rec)
     store["actions"].sort(key=lambda a: (a.get("actionDate", ""), a.get("actionTime", "")))
+
+    # A new milestone action is worth an issue only if no equivalent one has been
+    # reported before (same date and citation-stripped text).
+    hits = []
+    for a in new:
+        if is_milestone(a) and milestone_key(a) not in reported:
+            reported.add(milestone_key(a))
+            hits.append(a)
+    store["milestones_reported"] = sorted(reported)
+
     store.update(bill=f"{bill['congress']}/{bill['type']}/{bill['number']}", source=source_url,
                  retrieved_at=now, fetched_count=len(fetched))
     out.write_text(json.dumps(store, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -127,7 +164,6 @@ def main() -> int:
     print(f"{len(fetched)} actions fetched, {len(new)} new, {len(store['actions'])} stored -> {out.relative_to(ROOT)}")
     for a in new:
         print(f"  + {a.get('actionDate')} {a.get('text', '')[:110]}")
-    hits = [a for a in new if any(m in a.get("text", "").lower() for m in MILESTONES)]
     if hits:
         print("\nPossible milestones. Confirm against the official record, then update efta-ii.toml by hand:")
         for a in hits:

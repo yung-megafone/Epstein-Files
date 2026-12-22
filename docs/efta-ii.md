@@ -13,11 +13,11 @@ Anything circulating now that claims to be "EFTA II files" is unverified. Please
 ## Bill status
 
 <!-- BEGIN:bill-status -->
-*Generated from [`data/legislation/efta-ii.toml`](../data/legislation/efta-ii.toml). Checked 2026-12-18.*
+*Generated from [`data/legislation/efta-ii.toml`](../data/legislation/efta-ii.toml). Checked 2026-12-22.*
 
 | Bill | Stage | Presented | Enacted | Public law | Public release |
 |---|---|---|---|---|---|
-| H.R. 185 (119th Congress) | **Law by veto override (public law number pending)** | 2026-12-04 | 2026-12-17 | — | none |
+| H.R. 185 (119th Congress) | **Enacted** | 2026-12-04 | 2026-12-17 | 119-164 | none |
 
 Amends the original act (Public Law 119-38) to add court enforcement. Victims and state attorneys general can sue over unlawful withholding or redaction. A Member of Congress can sue if the DOJ does not give them unredacted access within 7 calendar days of a written request, or does not remedy or justify an alleged violation within 30 calendar days of written notice. The act also bars common-law privileges as grounds for withholding. **It sets no date for any public release of files.**
 
@@ -30,6 +30,7 @@ Amends the original act (Public Law 119-38) to add court enforcement. Victims an
 | 2026-12-16 | **Vetoed by President.** "Vetoed by President." 11:38 PM, House floor: "the veto message would be printed as a House Document (119-216)"; further consideration postponed to December 17. | [official record](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr185.xml) |
 | 2026-12-17 | **House overrides veto.** Passage, objections of the President to the contrary notwithstanding (2/3 required): passed 415–5 (12 not voting), Roll Call 379, 10:47 AM. | [official record](https://clerk.house.gov/Votes/2026379) |
 | 2026-12-17 | **Senate overrides veto; becomes law.** On overriding the veto: 98–1 (1 not voting), Senate Vote 316, 1:15 PM. Result: "Veto Overridden". Public law number not yet assigned. | [official record](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.htm) |
+| 2026-12-17 | **Became Public Law 119-164.** Congress.gov recorded H.R. 185 as Public Law No: 119-164, following the completed veto override. Enactment changes legislative status only; it is not a file release. | [official record](https://www.congress.gov/bill/119th-congress/house-bill/185/all-actions) |
 
 Related records:
 
