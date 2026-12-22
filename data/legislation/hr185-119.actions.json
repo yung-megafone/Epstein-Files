@@ -457,6 +457,18 @@
   ],
   "bill": "119/hr/185",
   "source": "https://api.congress.gov/v3/bill/119/hr/185/actions?format=json",
-  "retrieved_at": "2026-12-22T00:59:35+00:00",
-  "fetched_count": 57
+  "retrieved_at": "2026-12-22T14:36:48+00:00",
+  "fetched_count": 57,
+  "milestones_reported": [
+    "2026-12-04|presented to president.",
+    "2026-12-16|debate - the chair announced that the objections of the president to h.r. 185 would be spread at large upon the journal and the veto message would be printed as a house document (119-216).",
+    "2026-12-16|postponed consideration of veto message - the chair announced that further consideration of the veto message and the bill, h.r. 185, is postponed until the legislative day of december 17, 2026; and that on that legislative day, the house shall proceed to the constitutional question of reconsideration and dispose of such question without intervening motion. agreed to without objection.",
+    "2026-12-16|the chair announced that the objections of the president to h.r. 185 would be spread at large upon the journal and the veto message would be printed as a house document (119-216).",
+    "2026-12-16|vetoed by president.",
+    "2026-12-17|became public law no: 119-164.",
+    "2026-12-17|debate - pursuant to a previous order of the house of december 16, 2026, the unfinished business is the further consideration of the veto message of the president on h.r. 185. the house proceeded with one hour of debate on the objections of the president to the contrary notwithstanding.",
+    "2026-12-17|the chair laid before the house the veto message from the president.",
+    "2026-12-17|veto message considered in senate.",
+    "2026-12-17|veto message received in senate. ordered held at the desk."
+  ]
 }
