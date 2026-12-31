@@ -32,7 +32,7 @@ magnet:?xt=urn:btih:3db3fc05e2481513675a50e313333692995e19ca&dn=VOL00012&xl=1257
 
 **SHA256:** `b5314b7efca98e25d8b35e4b7fac3ebb3ca2e6cfd0937aa2300ca8b71543bbe2`
 
-**Swarm:** 11 seeders · 0 leechers (healthy; tracker counts as of 2026-12-30, a lower bound)
+**Swarm:** 12 seeders · 0 leechers (healthy; tracker counts as of 2026-12-31, a lower bound)
 
 <a id="internet-archive"></a>
 ### Internet Archive
